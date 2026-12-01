@@ -1,0 +1,1 @@
+nrf thing with a display and all that is cool af and all and the placment needs to be done doing this to activate a direcotyr like a directory so it goes good and all hi lol hows work these days faahss
