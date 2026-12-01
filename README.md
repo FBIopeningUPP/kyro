@@ -45,25 +45,29 @@ To keep the footprint compact without cramming the screen off to the side, the S
 
 Full CSV is in [BOM.csv](./BOM.csv) (and the JLCPCB-ready one is in [`production/assembly/kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv)).
 
-| Designator | Footprint | Qty | Value | Part # / MPN | LCSC |
-|---|---|---|---|---|---|
-| `U1` | `Nordic_AQFN-73-1EP_7x7mm_P0.5mm` | 1 | `nRF52840` | `nRF52840-QIAA` | [Search](https://www.lcsc.com/search?q=nRF52840) |
-| `U2` | `WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A` | 1 | `BQ25185DLHR` | `BQ25185DLHR` | [C19725033](https://www.lcsc.com/search?q=C19725033) |
-| `U3` | `TI_DQN0004A_X2SON-4_1x1mm_P0.65mm` | 1 | `TPS7A0230PDQNR` | `TPS7A0230PDQNR` | [C2867950](https://www.lcsc.com/search?q=C2867950) |
-| `U6` | `SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR` | 1 | `TPS22917DBVT` | `TPS22917DBVT` | [C2680344](https://www.lcsc.com/search?q=C2680344) |
-| `D1` | `USON-10_L2.5-W1.0-P0.50-BL` | 1 | `TPD4E05U06DQAR` | `TPD4E05U06DQAR` | [C138714](https://www.lcsc.com/search?q=C138714) |
-| `L1` | `ANT-SMD_L3.2-W1.6` | 1 | `2450AT18A0100001E` | `2450AT18A0100001E` | [C17430588](https://www.lcsc.com/search?q=C17430588) |
-| `J1` | `FFC-SMD_10P-P0.50_FH34SRJ-10S-0.5SH` | 1 | `LS011B7DH03` | `FH34SRJ-10S-0.5SH(50)` | [C324723](https://www.lcsc.com/search?q=C324723) |
-| `USB1` | `USB-C-SMD_TYPE-C-16P-CB0.8-073` | 1 | `TYPE-C 16P CB0.8 073` | `TYPE-C 16P CB0.8 073` | [C2906289](https://www.lcsc.com/search?q=C2906289) |
-| `X1` | `CRYSTAL-SMD_4P-L1.6-W1.2-BL` | 1 | `ECS-320-CDX-2152` | `ECS-320-CDX-2152` | [C5686354](https://www.lcsc.com/search?q=C5686354) |
-| `U4` | `CRYSTAL-SMD_L1.2-W1.0` | 1 | `ECS-.327-9-1210-TR` | `ECS-.327-9-1210-TR` | [C2450044](https://www.lcsc.com/search?q=C2450044) |
-| `SW1` | `KEY-SMD_B3U-1000PM` | 1 | `B3U-1000P` | `B3U-1000P` | [C231329](https://www.lcsc.com/search?q=C231329) |
-| `4.7nH1, 10uF1` | `0603` | 2 | `4.7nH / 10uH` | Inductors (RF match & DCDC) | — |
-| `15nH1` | `0402` | 1 | `15nH` | Inductor (nRF52840 DCDC) | — |
-| `C1, C6, C7, C8, C9, C10, C11, C12, C13, C14, C23, C29` | `0402` | 12 | `47nF–4.7uF / 100pF` | Decoupling & bulk caps | — |
-| `C2, C3, C4, C5` | `0603` | 4 | `1uF / 4.7uF / 10uF` | Power rail bulk caps | — |
-| `C15–C21, C24–C27` | `0201` | 11 | `0.5pF–1uF` | Crystal load, RF match (`C19` DNP), LCD caps | — |
-| `R1–R4, R8–R14, R16` | `0402 / 0201` | 12 | `0–2.2M` | USB CC/DNP, ISET, pull-ups, VBAT divider | — |
+| Designator | Footprint | Qty | Value | Part # / MPN | Link | Unit Cost | Total Cost |
+|---|---|---|---|---|---|---|---|
+| `U1` | `Nordic_AQFN-73-1EP_7x7mm_P0.5mm` | 1 | `nRF52840-QIAA-R` | `C190794` | [Buy](https://www.lcsc.com/product-detail/C190794.html) | $5.64 | $5.64 |
+| `U2` | `WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A` | 1 | `BQ25185DLHR` | `C19725033` | [Buy](https://www.lcsc.com/product-detail/C19725033.html) | $1.57 | $1.57 |
+| `U3` | `TI_DQN0004A_X2SON-4_1x1mm_P0.65mm` | 1 | `TPS7A0230PDQNR` | `C2867950` | [Buy](https://www.lcsc.com/product-detail/C2867950.html) | $0.95 | $0.95 |
+| `U6` | `SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR` | 1 | `TPS22917DBVT` | `C2680344` | [Buy](https://www.lcsc.com/product-detail/C2680344.html) | $0.22 | $0.22 |
+| `D1` | `USON-10_L2.5-W1.0-P0.50-BL` | 1 | `TPD4E05U06DQAR` | `C138714` | [Buy](https://www.lcsc.com/product-detail/C138714.html) | $0.07 | $0.07 |
+| `L1` | `ANT-SMD_L3.2-W1.6` | 1 | `2450AT18A0100001E` | `C17430588` | [Buy](https://www.lcsc.com/product-detail/C17430588.html) | $0.80 | $0.80 |
+| `J1` | `FFC-SMD_10P-P0.50_FH34SRJ-10S-0.5SH` | 1 | `FH34SRJ-10S-0.5SH(50)` | `C324723` | [Buy](https://www.lcsc.com/product-detail/C324723.html) | $0.35 | $0.35 |
+| `USB1` | `USB-C-SMD_TYPE-C-16P-CB0.8-073` | 1 | `TYPE-C 16P CB0.8 073` | `C2906289` | [Buy](https://www.lcsc.com/product-detail/C2906289.html) | $0.25 | $0.25 |
+| `X1` | `CRYSTAL-SMD_4P-L1.6-W1.2-BL` | 1 | `ECS-320-CDX-2152` | `C5686354` | [Buy](https://www.lcsc.com/product-detail/C5686354.html) | $0.45 | $0.45 |
+| `U4` | `CRYSTAL-SMD_L1.2-W1.0` | 1 | `ECS-.327-9-1210-TR` | `C2450044` | [Buy](https://www.lcsc.com/product-detail/C2450044.html) | $0.55 | $0.55 |
+| `SW1` | `KEY-SMD_B3U-1000PM` | 1 | `B3U-1000P` | `C231329` | [Buy](https://www.lcsc.com/product-detail/C231329.html) | $0.30 | $0.30 |
+| `4.7nH1, 10uF1` | `0603` | 2 | `4.7nH / 10uH` | — | [Buy](https://www.lcsc.com/search?q=0603%20inductor) | $0.05 | $0.10 |
+| `15nH1` | `0402` | 1 | `15nH` | — | [Buy](https://www.lcsc.com/search?q=0402%2015nH) | $0.04 | $0.04 |
+| `C1, C6–C14, C23, C29` | `C_0402_1005Metric` | 12 | `47nF–4.7uF / 100pF` | — | [Buy](https://www.lcsc.com/search?q=0402%20capacitor) | $0.01 | $0.14 |
+| `C2–C5` | `C_0603_1608Metric` | 4 | `1uF / 4.7uF / 10uF` | — | [Buy](https://www.lcsc.com/search?q=0603%20capacitor) | $0.02 | $0.09 |
+| `C15–C18, C20–C21, C24–C27` | `C_0201_0603Metric` | 10 | `0.5pF–1uF` | — | [Buy](https://www.lcsc.com/search?q=0201%20capacitor) | $0.01 | $0.12 |
+| `R1–R4` | `R_0402_1005Metric` | 4 | `0–24` | — | [Buy](https://www.lcsc.com/search?q=0402%20resistor) | $0.01 | $0.04 |
+| `R8–R14, R16` | `R_0201_0603Metric` | 8 | `2.2–4.7M` | — | [Buy](https://www.lcsc.com/search?q=0201%20resistor) | $0.01 | $0.08 |
+| | | | | | | GRAND TOTAL (PCBA) | $11.77 |
+
+*(Sharp `LS011B7DH03` display panel is sourced separately and plugs into `J1`.)*
 
 ## Source Files & Production
 
