@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "kyro") (type "KiCad") (uri "/home/milind/Pcb-Design/embassy/kyro/libs/kyro.kicad_sym") (options "") (descr ""))
+)
