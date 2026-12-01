@@ -8,3 +8,8 @@
     (layer "F.Cu")
     (condition "(A.Type == 'Pad' && A.memberOfFootprint('U1') && B.Type == 'Track') || (B.Type == 'Pad' && B.memberOfFootprint('U1') && A.Type == 'Track')")
     (constraint clearance (min 0.10mm)))
+
+(rule "nRF52840 signal escape width"
+    (layer "F.Cu")
+    (condition "A.Type == 'Track' && A.NetClass == 'Default' && A.intersectsCourtyard('U1')")
+    (constraint track_width (opt 0.09mm)))
