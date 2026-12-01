@@ -2,16 +2,16 @@
 
 ![Kyro Cover](./image/cover.png)
 
-Kyro is a tiny open-source **nRF52840** BLE / 802.15.4 dev module (`18 × 49 × 0.8 mm`) with a **Sharp LS011B7DH03** 1.1" (160×68) Memory LCD mounted right on top of the board. It's a 4-layer ENIG PCB (white soldermask, black silkscreen) with a mid-mount USB-C port, Li-Ion battery charging, a 2.4 GHz chip antenna, and 38 castellated pads around the edges so you can use it standalone or solder it straight onto another PCB.
+Kyro is a tiny `18 × 49 mm` **nRF52840** board with a **Sharp LS011B7DH03** 1.1" memory LCD floating right over the PCB. It's a 0.8 mm 4-layer ENIG board with a mid-mount USB-C, Li-Ion charging, a 2.4 GHz chip antenna, and 38 castellated pads on the sides—so you can run it standalone or just solder the whole module straight onto another board.
 
-To keep the footprint compact without cramming the screen off to the side, the Sharp glass sits on a small 3D-printed 4-corner cradle right over the nRF52840 and passives. Power is handled by a TI **BQ25185** Li-Ion charger with power-path, a **TPS7A0230** `3.0 V` LDO, and a **TPS22917** load switch (`LCD_3V0`) so firmware can completely shut off the display rail during sleep. The 10-pin `0.5 mm` FPC loops out the bottom into the **FH34SRJ-10S** ZIF connector, and the sides of the bracket stay recessed so all 38 castellations are easy to reach with a soldering iron.
+I didn't want to make the board twice as big just to fit a screen next to the chip, so the Sharp glass sits on a little 3D-printed bracket right over the nRF52840 and passives. The 10-pin flex loops around the bottom into the **FH34SRJ-10S** ZIF connector, and I left the middle sides of the bracket recessed so you don't burn plastic trying to solder the side castellations. For power, a **BQ25185** takes USB-C / Li-Ion power-path into a **TPS7A0230** `3.0 V` LDO, and there's a **TPS22917** load switch on `LCD_3V0` so you can completely kill display power when sleeping.
 
 ## How to Use It
 
-1. **Print and mount the cradle:** Print [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl) (SLA/MJF is cleanest, or FDM at 0.1 mm layer height) and tack the 4 corner feet onto the empty pads on the PCB with a drop of CA glue or thin double-sided tape.
-2. **Connect the display:** Open the latch on `J1` (`FH34SRJ-10S`), slide in the LS011B7DH03's 10-pin FPC tail, close the latch, and snap the `0.75 mm` glass into the cradle.
-3. **Power & flash:** Plug in USB-C (`USB1`) or hook a Li-Ion cell up to `VBAT`. `SWDIO`, `SWDCLK`, and `RESET` are all broken out on the edge castellations for flashing and debugging.
-4. **Drop it on another board (optional):** All 38 pads sit on a `1.60 mm` pitch, with the full pinout printed right on the bottom silkscreen.
+1. **Print the bracket:** Print [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl) (SLA/MJF comes out cleanest, or 0.1 mm FDM) and tack the 4 corner feet onto the board with a tiny bit of superglue or double-sided tape.
+2. **Hook up the screen:** Flip up the latch on `J1`, slide the Sharp display's 10-pin flex in, lock it down, and drop the glass into the bracket.
+3. **Power & flash:** Plug in USB-C (`USB1`) or a 1S Li-Ion on `VBAT`, then flash it over `SWDIO` / `SWDCLK` (or USB bootloader).
+4. **Solder it onto something (optional):** All 38 side pads are on a `1.60 mm` pitch with the full pinout silkscreened on the bottom.
 
 ## Gallery
 
@@ -82,13 +82,13 @@ Full CSV is in [BOM.csv](./BOM.csv) (and the JLCPCB-ready one is in [`production
 
 ### Build Instructions
 
-1. **Order the PCBs:** Upload [`/production/kyro-gerbers.zip`](./production/kyro-gerbers.zip) to JLCPCB / PCBWay. Pick **4-layer**, **0.8 mm thickness**, **ENIG**, **white soldermask**, **black silkscreen**, and turn on **castellated holes** (`0.09 mm` min trace/space, `0.15 mm` min drill).
-2. **Assemble it:** Hand [`kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv) and [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv) to the fab for PCBA, or use a stencil and hot plate at home (hand-soldering the `AQFN-73` nRF52840 and `0201` RF parts without paste is no fun).
-3. **Put the screen on:** Print [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl), stick the 4 corner feet onto the board, slide the LS011B7DH03 FPC into `J1`, and clip the glass into the cradle.
+1. **Order the boards:** Throw [`/production/kyro-gerbers.zip`](./production/kyro-gerbers.zip) into JLCPCB or PCBWay—4-layer, `0.8 mm`, ENIG, white mask, black silk, and check the castellated holes option (`0.09 mm` min trace/space, `0.15 mm` min drill).
+2. **Assemble:** Use [`kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv) + [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv) for PCBA, or grab a stencil and hot plate (you definitely don't want to hand-solder an `AQFN-73` and `0201`s with just an iron).
+3. **Mount the screen:** Print [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl), glue the 4 feet down, plug the flex into `J1`, and pop the LCD in.
 
 ## Sanity Checks
 
-- ESD protection (`TPD4E05U06`) on `USB_P`, `USB_N`, `CC1`, and `CC2`, plus `5.1 kΩ` CC pull-downs (`R13`, `R14`).
-- 3×3 GND via array under the `nRF52840` center pad, coplanar GND via fence along the `2.4 GHz` antenna trace to `L1`, and 4-layer GND stitching across the board (`0` DRC unconnected items).
-- `BQ25185` Li-Ion charger/power-path + `TPS7A0230` 3.0 V LDO + `TPS22917` load-switched display rail (`LCD_3V0`) + `BAT_ADC` resistor divider.
-- Display cradle clears all SMD components, the `FH34SRJ-10S` latch, and all 38 side castellations.
+- ESD protection (`TPD4E05U06`) on the USB lines (`USB_P`, `USB_N`, `CC1`, `CC2`) plus `5.1 kΩ` CC resistors (`R13`, `R14`) so USB-C actually enumerates.
+- 3×3 GND via grid under the `nRF52840` center pad, via fence along the `2.4 GHz` trace out to `L1`, and 4-layer GND stitching everywhere (`0` unconnected items in DRC).
+- `BQ25185` Li-Ion charger + `TPS7A0230` 3.0 V LDO + `TPS22917` display power switch (`LCD_3V0`) + `BAT_ADC` divider to check battery voltage.
+- Display bracket clears all the tall parts underneath, leaves the `J1` latch reachable, and doesn't get in the way of the 38 side pads.
