@@ -41,38 +41,78 @@ I didn't want to make the board twice as big just to fit a screen next to the ch
 
 ## Bill of Materials (BoM)
 
-Full CSV is in [BOM.csv](./BOM.csv) (JLCPCB-ready CSV in [`production/assembly/kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv), Semikart BOM upload CSV in [`kyro-BOM-semikart.csv`](./production/assembly/kyro-BOM-semikart.csv), and copy-paste pipe list for Semikart Search by Multiple Parts in [`semikart-search-parts.txt`](./production/assembly/semikart-search-parts.txt)).
+Full Fabricate-ready BOM CSV is in [BOM.csv](./BOM.csv) (identical copies in [`production/assembly/BOM.csv`](./production/assembly/BOM.csv) and [`kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv)).
 
-| Designator | Footprint | Qty | Value | Part # / MPN (LCSC) | DigiKey India | Unit Cost | Total Cost |
-|---|---|---|---|---|---|---|---|
-| `U1` | `Nordic_AQFN-73-1EP_7x7mm_P0.5mm` | 1 | `nRF52840-QIAA-R` | `C190794` | [Buy](https://www.digikey.in/en/products/detail/nordic-semiconductor-asa/NRF52840-QIAA-R/8595561) | $5.64 | $5.64 |
-| `U2` | `WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A` | 1 | `BQ25185DLHR` | `C19725033` | [Buy](https://www.digikey.in/en/products/result?keywords=BQ25185DLHR) | $1.57 | $1.57 |
-| `U3` | `TI_DQN0004A_X2SON-4_1x1mm_P0.65mm` | 1 | `TPS7A0230PDQNR` | `C2867950` | [Buy](https://www.digikey.in/en/products/result?keywords=TPS7A0230PDQNR) | $0.95 | $0.95 |
-| `U6` | `SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR` | 1 | `TPS22917DBVT` | `C2680344` | [Buy](https://www.digikey.in/en/products/result?keywords=TPS22917DBVT) | $0.22 | $0.22 |
-| `D1` | `USON-10_L2.5-W1.0-P0.50-BL` | 1 | `TPD4E05U06DQAR` | `C138714` | [Buy](https://www.digikey.in/en/products/result?keywords=TPD4E05U06DQAR) | $0.07 | $0.07 |
-| `L1` | `ANT-SMD_L3.2-W1.6` | 1 | `2450AT18A0100001E` | `C17430588` | [Buy](https://www.digikey.in/en/products/result?keywords=2450AT18A0100001E) | $0.80 | $0.80 |
-| `J1` | `FFC-SMD_10P-P0.50_FH34SRJ-10S-0.5SH` | 1 | `FH34SRJ-10S-0.5SH(50)` | `C324723` | [Buy](https://www.digikey.in/en/products/result?keywords=FH34SRJ-10S-0.5SH%2850%29) | $0.35 | $0.35 |
-| `USB1` | `USB-C-SMD_TYPE-C-16P-CB0.8-073` | 1 | `TYPE-C 16P CB0.8 073` *(alt: `USB4500-03-0-A`)* | `C2906289` | [Buy](https://www.digikey.in/en/products/result?keywords=USB4500-03-0-A) | $0.25 | $0.25 |
-| `X1` | `CRYSTAL-SMD_4P-L1.6-W1.2-BL` | 1 | `ECS-320-CDX-2152` | `C5686354` | [Buy](https://www.digikey.in/en/products/result?keywords=ECS-320-CDX-2152) | $0.45 | $0.45 |
-| `U4` | `CRYSTAL-SMD_L1.2-W1.0` | 1 | `ECS-.327-9-1210-TR` | `C2450044` | [Buy](https://www.digikey.in/en/products/result?keywords=ECS-.327-9-1210-TR) | $0.55 | $0.55 |
-| `SW1` | `KEY-SMD_B3U-1000PM` | 1 | `B3U-1000P` | `C231329` | [Buy](https://www.digikey.in/en/products/detail/aratas-formerly-omron-components/B3U-1000P/1815595) | $0.30 | $0.30 |
-| `4.7nH1, 10uF1` | `0603` | 2 | `4.7nH` (`MLG0603P4N7HT000`) / `10uH` (`MLZ1608N100LT000`) | — | [4.7nH](https://www.digikey.in/en/products/result?keywords=MLG0603P4N7HT000) / [10uH](https://www.digikey.in/en/products/result?keywords=MLZ1608N100LT000) | $0.05 | $0.10 |
-| `15nH1` | `0402` | 1 | `15nH` (`AIMC-0402-15NJ-T`) | — | [Buy](https://www.digikey.in/en/products/result?keywords=AIMC-0402-15NJ-T) | $0.04 | $0.04 |
-| `C1, C6–C14, C23, C29` | `C_0402_1005Metric` | 12 | `47nF–4.7uF / 100pF` | — | [Buy](https://www.digikey.in/en/products/filter/ceramic-capacitors/60) | $0.01 | $0.14 |
-| `C2–C5` | `C_0603_1608Metric` | 4 | `1uF / 4.7uF / 10uF` | — | [Buy](https://www.digikey.in/en/products/filter/ceramic-capacitors/60) | $0.02 | $0.09 |
-| `C15–C18, C20–C21, C24–C27, C30` | `C_0201_0603Metric` | 11 | `0.5pF–4.7uF` | — | [Buy](https://www.digikey.in/en/products/filter/ceramic-capacitors/60) | $0.01 | $0.14 |
-| `R1–R4` | `R_0402_1005Metric` | 4 | `0–24` | — | [Buy](https://www.digikey.in/en/products/filter/chip-resistor-surface-mount/52) | $0.01 | $0.04 |
-| `R8–R14, R16–R17` | `R_0201_0603Metric` | 9 | `2.2–4.7M` | — | [Buy](https://www.digikey.in/en/products/filter/chip-resistor-surface-mount/52) | $0.01 | $0.09 |
-| | | | | | | GRAND TOTAL (PCBA) | $11.80 |
+| Designator | Component / Description | Footprint | Qty | Order Qty (Min) | MPN | Link | Unit Price (INR) | Total (INR) |
+|---|---|---|---:|---:|---|---|---:|---:|
+| `U1` | nRF52840-QIAA-R | `Nordic_AQFN-73-1EP_7x7mm_P0.5mm` | 1 | 1 | `NRF52840-QIAA-R` | [Link](https://www.digikey.in/en/products/detail/nordic-semiconductor-asa/NRF52840-QIAA-R/8595561) | ₹1483.51 | ₹1483.51 |
+| `U2` | BQ25185DLHR | `WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A` | 1 | 1 | `BQ25185DLHR` | [Link](https://www.digikey.in/en/products/result?keywords=BQ25185DLHR) | ₹412.96 | ₹412.96 |
+| `U3` | TPS7A0230PDQNR | `TI_DQN0004A_X2SON-4_1x1mm_P0.65mm` | 1 | 1 | `TPS7A0230PDQNR` | [Link](https://www.digikey.in/en/products/result?keywords=TPS7A0230PDQNR) | ₹249.88 | ₹249.88 |
+| `U6` | TPS22917DBVT | `SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR` | 1 | 1 | `TPS22917DBVT` | [Link](https://www.digikey.in/en/products/result?keywords=TPS22917DBVT) | ₹57.87 | ₹57.87 |
+| `D1` | TPD4E05U06DQAR | `USON-10_L2.5-W1.0-P0.50-BL` | 1 | 5 | `TPD4E05U06DQAR` | [Link](https://www.digikey.in/en/products/result?keywords=TPD4E05U06DQAR) | ₹18.41 | ₹18.41 |
+| `L1` | 2450AT18A0100001E | `ANT-SMD_L3.2-W1.6` | 1 | 1 | `2450AT18A0100001E` | [Link](https://www.digikey.in/en/products/result?keywords=2450AT18A0100001E) | ₹210.43 | ₹210.43 |
+| `J1` | FH34SRJ-10S-0.5SH(50) | `FFC-SMD_10P-P0.50_FH34SRJ-10S-0.5SH` | 1 | 1 | `FH34SRJ-10S-0.5SH(50)` | [Link](https://www.digikey.in/en/products/result?keywords=FH34SRJ-10S-0.5SH%2850%29) | ₹92.06 | ₹92.06 |
+| `USB1` | USB4500-03-0-A (USB-C 16P 0.8mm) | `USB-C-SMD_TYPE-C-16P-CB0.8-073` | 1 | 1 | `USB4500-03-0-A` | [Link](https://www.digikey.in/en/products/result?keywords=USB4500-03-0-A) | ₹65.76 | ₹65.76 |
+| `X1` | ECS-320-CDX-2152 | `CRYSTAL-SMD_4P-L1.6-W1.2-BL` | 1 | 1 | `ECS-320-CDX-2152` | [Link](https://www.digikey.in/en/products/result?keywords=ECS-320-CDX-2152) | ₹118.36 | ₹118.36 |
+| `U4` | ECS-.327-9-1210-TR | `CRYSTAL-SMD_L1.2-W1.0` | 1 | 1 | `ECS-.327-9-1210-TR` | [Link](https://www.digikey.in/en/products/result?keywords=ECS-.327-9-1210-TR) | ₹144.67 | ₹144.67 |
+| `SW1` | B3U-1000P | `KEY-SMD_B3U-1000PM` | 1 | 1 | `B3U-1000P` | [Link](https://www.digikey.in/en/products/detail/aratas-formerly-omron-components/B3U-1000P/1815595) | ₹78.91 | ₹78.91 |
+| `4.7nH1` | 4.7nH Inductor 0603 | `0603` | 1 | 1 | `CI160808-4N7D` | [Link](https://www.digikey.in/en/products/result?keywords=CI160808-4N7D) | ₹13.15 | ₹13.15 |
+| `10uF1` | 10uH Inductor 0603 | `0603` | 1 | 1 | `MLZ1608N100LT000` | [Link](https://www.digikey.in/en/products/result?keywords=MLZ1608N100LT000) | ₹13.15 | ₹13.15 |
+| `15nH1` | 15nH Inductor 0402 | `0402` | 1 | 1 | `AIMC-0402-15NJ-T` | [Link](https://www.digikey.in/en/products/result?keywords=AIMC-0402-15NJ-T) | ₹10.52 | ₹10.52 |
+| `C2` | 10uF MLCC 0603 | `C_0603_1608Metric` | 1 | 10 | `GRM188R61A106KE69D` | [Link](https://www.digikey.in/en/products/result?keywords=GRM188R61A106KE69D) | ₹7.89 | ₹7.89 |
+| `C4` | 4.7uF MLCC 0603 | `C_0603_1608Metric` | 1 | 1 | `CL10A475KP8NNNC` | [Link](https://www.digikey.in/en/products/result?keywords=CL10A475KP8NNNC) | ₹5.26 | ₹5.26 |
+| `C3,C5` | 1uF MLCC 0603 | `C_0603_1608Metric` | 2 | 2 | `CC0603KRX7R7BB105` | [Link](https://www.digikey.in/en/products/result?keywords=CC0603KRX7R7BB105) | ₹5.26 | ₹10.52 |
+| `C10,C29` | 4.7uF MLCC 0402 | `C_0402_1005Metric` | 2 | 10 | `GRM155R60J475ME47D` | [Link](https://www.digikey.in/en/products/result?keywords=GRM155R60J475ME47D) | ₹5.26 | ₹10.52 |
+| `C1` | 2.2uF MLCC 0402 | `C_0402_1005Metric` | 1 | 10 | `GRM155R61A225KE95D` | [Link](https://www.digikey.in/en/products/result?keywords=GRM155R61A225KE95D) | ₹5.26 | ₹5.26 |
+| `C8,C11,C23` | 1uF MLCC 0402 | `C_0402_1005Metric` | 3 | 10 | `C0402C105K8PACTU` | [Link](https://www.digikey.in/en/products/result?keywords=C0402C105K8PACTU) | ₹2.63 | ₹7.89 |
+| `C6,C12,C13,C14` | 100nF MLCC 0402 | `C_0402_1005Metric` | 4 | 10 | `GRM155R71C104KA88D` | [Link](https://www.digikey.in/en/products/result?keywords=GRM155R71C104KA88D) | ₹2.63 | ₹10.52 |
+| `C9` | 47nF MLCC 0402 | `C_0402_1005Metric` | 1 | 100 | `GRM155R71H473KE14D` | [Link](https://www.digikey.in/en/products/result?keywords=GRM155R71H473KE14D) | ₹2.63 | ₹2.63 |
+| `C7` | 100pF MLCC 0402 | `C_0402_1005Metric` | 1 | 10 | `GRM1555C1H101JA01D` | [Link](https://www.digikey.in/en/products/result?keywords=GRM1555C1H101JA01D) | ₹2.63 | ₹2.63 |
+| `C30` | 4.7uF MLCC 0201 | `C_0201_0603Metric` | 1 | 10 | `GRM035R60J475ME15D` | [Link](https://www.digikey.in/en/products/result?keywords=GRM035R60J475ME15D) | ₹5.26 | ₹5.26 |
+| `C25,C26` | 1uF MLCC 0201 | `C_0201_0603Metric` | 2 | 10 | `GRM033R61A105ME15D` | [Link](https://www.digikey.in/en/products/result?keywords=GRM033R61A105ME15D) | ₹2.63 | ₹5.26 |
+| `C27` | 100nF MLCC 0201 | `C_0201_0603Metric` | 1 | 10 | `GRM033Z71C104ME14D` | [Link](https://www.digikey.in/en/products/result?keywords=GRM033Z71C104ME14D) | ₹2.63 | ₹2.63 |
+| `C24` | 470pF (500pF) MLCC 0201 | `C_0201_0603Metric` | 1 | 10 | `GRM0335C1H471JE01D` | [Link](https://www.digikey.in/en/products/result?keywords=GRM0335C1H471JE01D) | ₹2.63 | ₹2.63 |
+| `C15,C16,C17,C18` | 12pF MLCC 0201 | `C_0201_0603Metric` | 4 | 10 | `CBR02C120F3GAC` | [Link](https://www.digikey.in/en/products/result?keywords=CBR02C120F3GAC) | ₹2.63 | ₹10.52 |
+| `C21` | 0.8pF RF MLCC 0201 | `C_0201_0603Metric` | 1 | 1 | `GJM0335C1HR80WB01D` | [Link](https://www.digikey.in/en/products/result?keywords=GJM0335C1HR80WB01D) | ₹5.26 | ₹5.26 |
+| `C20` | 0.5pF RF MLCC 0201 | `C_0201_0603Metric` | 1 | 1 | `GJM0335C1HR50WB01D` | [Link](https://www.digikey.in/en/products/result?keywords=GJM0335C1HR50WB01D) | ₹5.26 | ₹5.26 |
+| `R1` | 24 Ohm Resistor 0402 | `R_0402_1005Metric` | 1 | 10 | `RC0402FR-0724RL` | [Link](https://www.digikey.in/en/products/result?keywords=RC0402FR-0724RL) | ₹2.63 | ₹2.63 |
+| `R2` | 5.9k Resistor 0402 | `R_0402_1005Metric` | 1 | 10 | `RC0402FR-075K9L` | [Link](https://www.digikey.in/en/products/result?keywords=RC0402FR-075K9L) | ₹2.63 | ₹2.63 |
+| `R3,R4` | 0 Ohm Jumper 0402 | `R_0402_1005Metric` | 2 | 2 | `RC0402JR-070RL` | [Link](https://www.digikey.in/en/products/result?keywords=RC0402JR-070RL) | ₹2.63 | ₹5.26 |
+| `R8,R13,R14` | 5.1k Resistor 0201 | `R_0201_0603Metric` | 3 | 10 | `RC0201FR-075K1L` | [Link](https://www.digikey.in/en/products/result?keywords=RC0201FR-075K1L) | ₹2.63 | ₹7.89 |
+| `R9` | 4.7M Resistor 0201 | `R_0201_0603Metric` | 1 | 10 | `RC0201JR-074M7L` | [Link](https://www.digikey.in/en/products/result?keywords=RC0201JR-074M7L) | ₹2.63 | ₹2.63 |
+| `R10` | 2.2M Resistor 0201 | `R_0201_0603Metric` | 1 | 1 | `RC0201JR-072M2L` | [Link](https://www.digikey.in/en/products/result?keywords=RC0201JR-072M2L) | ₹2.63 | ₹2.63 |
+| `R11` | 680k Resistor 0201 | `R_0201_0603Metric` | 1 | 10 | `RC0201FR-07680KL` | [Link](https://www.digikey.in/en/products/result?keywords=RC0201FR-07680KL) | ₹2.63 | ₹2.63 |
+| `R12,R17` | 10k Resistor 0201 | `R_0201_0603Metric` | 2 | 2 | `RC0201FR-0710KL` | [Link](https://www.digikey.in/en/products/result?keywords=RC0201FR-0710KL) | ₹2.63 | ₹5.26 |
+| `R16` | 2.2 Ohm Resistor 0201 | `R_0201_0603Metric` | 1 | 10 | `RC0201FR-072R2L` | [Link](https://www.digikey.in/en/products/result?keywords=RC0201FR-072R2L) | ₹2.63 | ₹2.63 |
+| `DISP1` | Sharp LS011B7DH03 1.08in Memory LCD (backorder/wait for source) | `Sharp_LS011B7DH03` | 1 | 1 | `LS011B7DH03` | [Link](https://www.digikey.in/en/products/result?keywords=LS011B7DH03) | ₹700.00 | ₹700.00 |
+| `MECH1` | 3D-Printed Display Bracket (PLA/Resin Filament pro-rated) | `Custom_3D_Print` | 1 | 1 | `Sharp_LS011B7DH03_Bracket` | [Link](https://printlegion.hackclub.com/) | ₹10.00 | ₹10.00 |
+| `PCB1` | 4-Layer HASL PCB Fabrication (Robu.in) | `18x49x0.8mm_4L_HASL` | 1 | 1 | `KYRO-4L-HASL` | [Link](https://robu.in/services) | ₹1800.00 | ₹1800.00 |
+| — | GST (18% on LionCircuits Parts Kit) | — | 1 | 1 | `GST-18PCT` | [Link](https://www.lioncircuits.com/) | ₹558.68 | ₹558.68 |
+| — | Shipping (LionCircuits Parts Kit - Free) | — | 1 | 1 | `SHIPPING` | [Link](https://www.lioncircuits.com/) | ₹0.00 | ₹0.00 |
+| | | | | | | **Total including shipping** | | **₹6,172.45** |
 
-*(Sharp `LS011B7DH03` display panel is sourced separately and plugs into `J1`. Links point to [DigiKey India](https://www.digikey.in) for easy single-unit / Cut-Tape sourcing in India; `USB1` uses LCSC `C2906289` on the PCB footprint, with GCT `USB4500-03-0-A` listed as the closest 16-pin 0.8 mm mid-mount DigiKey equivalent—verify pad alignment before swapping.)*
+### Cost Summary (1-Board Kit — India Sourcing)
+
+| Line Item | Amount |
+|---|---:|
+| Electronic Components (LionCircuits — 1 board) | ₹3,103.77 |
+| Shipping (LionCircuits Parts Kit) | Free (₹0.00) |
+| Subtotal (Parts + Shipping) | ₹3,103.77 |
+| GST (18% on Parts Kit) | ₹558.68 |
+| *LionCircuits Parts Order Total* | *₹3,662.00* |
+| 4-Layer HASL PCB Fabrication ([Robu.in](https://robu.in/services)) | ₹1,800.00 |
+| Sharp `LS011B7DH03` Memory LCD ([DigiKey India](https://www.digikey.in/en/products/result?keywords=LS011B7DH03)) | ₹700.00 |
+| 3D-Printed Display Bracket ([Printing Legion](https://printlegion.hackclub.com/) / pro-rated filament) | ₹10.00 |
+| **Total including shipping** | **₹6,172.45** |
+
+*(All electronic part links point to [DigiKey India](https://www.digikey.in) for sourcing in India. `USB1` uses LCSC `C2906289` pad geometry on the PCB footprint, with GCT `USB4500-03-0-A` listed as the 16-pin 0.8 mm mid-mount DigiKey equivalent—verify pad alignment before soldering.)*
 
 ## Source Files & Production
 
 - **KiCad 10 Project:** [`/hardware/pcb/`](./hardware/pcb/) (`pcb.kicad_sch`, `pcb.kicad_pcb`, `pcb.kicad_pro`, `pcb.kicad_dru`)
 - **Production Files:** [`/production/`](./production/)
   - [`kyro-gerbers.zip`](./production/kyro-gerbers.zip) & [`/production/gerbers/`](./production/gerbers/) — 4-layer Gerbers, PTH/NPTH Excellon drills, drill maps, and `pcb-job.gbrjob`
-  - [`/production/assembly/`](./production/assembly/) — [`kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv), [`kyro-BOM-semikart.csv`](./production/assembly/kyro-BOM-semikart.csv), [`semikart-search-parts.txt`](./production/assembly/semikart-search-parts.txt), [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv), [`BOM.csv`](./production/assembly/BOM.csv), and [`kyro-schematic.pdf`](./production/assembly/kyro-schematic.pdf)
+  - [`/production/assembly/`](./production/assembly/) — [`kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv), [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv), [`BOM.csv`](./production/assembly/BOM.csv), and [`kyro-schematic.pdf`](./production/assembly/kyro-schematic.pdf)
   - [`/production/3d/`](./production/3d/) — Full board STEP ([`kyro-pcb.step`](./production/3d/kyro-pcb.step)) and printable display cradle ([`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl))
   - [`kyro-drc-report.json`](./production/kyro-drc-report.json) — KiCad DRC output (`0` DRC errors, `0` unconnected items)
 - **Libraries & 3D Models:** [`/libs/`](./libs/)
@@ -80,7 +120,7 @@ Full CSV is in [BOM.csv](./BOM.csv) (JLCPCB-ready CSV in [`production/assembly/k
 
 ### Build Instructions
 
-1. **Order the boards:** Throw [`/production/kyro-gerbers.zip`](./production/kyro-gerbers.zip) into JLCPCB or PCBWay—4-layer, `0.8 mm`, ENIG, white mask, black silk, and check the castellated holes option (`0.09 mm` min trace/space, `0.15 mm` min drill).
+1. **Order the boards:** Upload [`/production/kyro-gerbers.zip`](./production/kyro-gerbers.zip) to [Robu.in PCB Services](https://robu.in/services) (4-layer, `0.8 mm`, HASL, `₹1,800`) or any fab supporting `0.09 mm` trace/space, `0.15 mm` min drill, and castellated holes.
 2. **Assemble:** Use [`kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv) + [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv) for PCBA, or grab a stencil and hot plate (you definitely don't want to hand-solder an `AQFN-73` and `0201`s with just an iron).
 3. **Mount the screen:** Print [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl), glue the 4 feet down, plug the flex into `J1`, and pop the LCD in.
 
