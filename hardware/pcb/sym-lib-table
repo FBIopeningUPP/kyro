@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "kyro") (type "KiCad") (uri "/home/milind/Pcb-Design/embassy/kyro/libs/kyro.kicad_sym") (options "") (descr ""))
 	(lib (name "Sharp_LS011B7DH03") (type "KiCad") (uri "/home/milind/Pcb-Design/embassy/kyro/libs/Sharp_LS011B7DH03.kicad_sym") (options "") (descr ""))
+	(lib (name "kyro_pad") (type "KiCad") (uri "/home/milind/Pcb-Design/embassy/kyro/libs/kyro_pad.kicad_sym") (options "") (descr ""))
 )
