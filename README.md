@@ -113,7 +113,7 @@ Full Fabricate-ready BOM CSV is in [BOM.csv](./BOM.csv) (identical copy in [`pro
 - **Production Files:** [`/production/`](./production/)
   - [`kyro-gerbers.zip`](./production/kyro-gerbers.zip) & [`/production/gerbers/`](./production/gerbers/) — 4-layer Gerbers, PTH/NPTH Excellon drills, drill maps, and `pcb-job.gbrjob`
   - [`/production/assembly/`](./production/assembly/) — [`BOM.csv`](./production/assembly/BOM.csv), [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv), and [`kyro-schematic.pdf`](./production/assembly/kyro-schematic.pdf)
-  - [`/production/3d/`](./production/3d/) — Full board STEP ([`kyro-pcb.step`](./production/3d/kyro-pcb.step)) and printable display cradle ([`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl))
+  - [`/production/3d/`](./production/3d/) — Full assembly STEP ([`kyro-full-assembly.step`](./production/3d/kyro-full-assembly.step)), bare PCB+electronics STEP ([`kyro-pcb.step`](./production/3d/kyro-pcb.step)), and printable display cradle ([`Sharp_LS011B7DH03_Bracket.step`](./production/3d/Sharp_LS011B7DH03_Bracket.step), [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl))
   - [`kyro-drc-report.json`](./production/kyro-drc-report.json) — KiCad DRC output (`0` DRC errors, `0` unconnected items)
 - **Libraries & 3D Models:** [`/libs/`](./libs/)
 - **Renders & Layer Views:** [`/image/`](./image/) and [`/image/layers/`](./image/layers/)
