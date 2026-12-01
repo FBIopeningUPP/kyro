@@ -41,38 +41,38 @@ I didn't want to make the board twice as big just to fit a screen next to the ch
 
 ## Bill of Materials (BoM)
 
-Full CSV is in [BOM.csv](./BOM.csv) (and the JLCPCB-ready one is in [`production/assembly/kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv)).
+Full CSV is in [BOM.csv](./BOM.csv) (JLCPCB-ready CSV in [`production/assembly/kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv), Semikart BOM upload CSV in [`kyro-BOM-semikart.csv`](./production/assembly/kyro-BOM-semikart.csv), and copy-paste pipe list for Semikart Search by Multiple Parts in [`semikart-search-parts.txt`](./production/assembly/semikart-search-parts.txt)).
 
-| Designator | Footprint | Qty | Value | Part # / MPN | Link | Unit Cost | Total Cost |
+| Designator | Footprint | Qty | Value | Part # / MPN (LCSC) | DigiKey India | Unit Cost | Total Cost |
 |---|---|---|---|---|---|---|---|
-| `U1` | `Nordic_AQFN-73-1EP_7x7mm_P0.5mm` | 1 | `nRF52840-QIAA-R` | `C190794` | [Buy](https://www.lcsc.com/product-detail/C190794.html) | $5.64 | $5.64 |
-| `U2` | `WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A` | 1 | `BQ25185DLHR` | `C19725033` | [Buy](https://www.lcsc.com/product-detail/C19725033.html) | $1.57 | $1.57 |
-| `U3` | `TI_DQN0004A_X2SON-4_1x1mm_P0.65mm` | 1 | `TPS7A0230PDQNR` | `C2867950` | [Buy](https://www.lcsc.com/product-detail/C2867950.html) | $0.95 | $0.95 |
-| `U6` | `SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR` | 1 | `TPS22917DBVT` | `C2680344` | [Buy](https://www.lcsc.com/product-detail/C2680344.html) | $0.22 | $0.22 |
-| `D1` | `USON-10_L2.5-W1.0-P0.50-BL` | 1 | `TPD4E05U06DQAR` | `C138714` | [Buy](https://www.lcsc.com/product-detail/C138714.html) | $0.07 | $0.07 |
-| `L1` | `ANT-SMD_L3.2-W1.6` | 1 | `2450AT18A0100001E` | `C17430588` | [Buy](https://www.lcsc.com/product-detail/C17430588.html) | $0.80 | $0.80 |
-| `J1` | `FFC-SMD_10P-P0.50_FH34SRJ-10S-0.5SH` | 1 | `FH34SRJ-10S-0.5SH(50)` | `C324723` | [Buy](https://www.lcsc.com/product-detail/C324723.html) | $0.35 | $0.35 |
-| `USB1` | `USB-C-SMD_TYPE-C-16P-CB0.8-073` | 1 | `TYPE-C 16P CB0.8 073` | `C2906289` | [Buy](https://www.lcsc.com/product-detail/C2906289.html) | $0.25 | $0.25 |
-| `X1` | `CRYSTAL-SMD_4P-L1.6-W1.2-BL` | 1 | `ECS-320-CDX-2152` | `C5686354` | [Buy](https://www.lcsc.com/product-detail/C5686354.html) | $0.45 | $0.45 |
-| `U4` | `CRYSTAL-SMD_L1.2-W1.0` | 1 | `ECS-.327-9-1210-TR` | `C2450044` | [Buy](https://www.lcsc.com/product-detail/C2450044.html) | $0.55 | $0.55 |
-| `SW1` | `KEY-SMD_B3U-1000PM` | 1 | `B3U-1000P` | `C231329` | [Buy](https://www.lcsc.com/product-detail/C231329.html) | $0.30 | $0.30 |
-| `4.7nH1, 10uF1` | `0603` | 2 | `4.7nH / 10uH` | — | [Buy](https://www.lcsc.com/search?q=0603%20inductor) | $0.05 | $0.10 |
-| `15nH1` | `0402` | 1 | `15nH` | — | [Buy](https://www.lcsc.com/search?q=0402%2015nH) | $0.04 | $0.04 |
-| `C1, C6–C14, C23, C29` | `C_0402_1005Metric` | 12 | `47nF–4.7uF / 100pF` | — | [Buy](https://www.lcsc.com/search?q=0402%20capacitor) | $0.01 | $0.14 |
-| `C2–C5` | `C_0603_1608Metric` | 4 | `1uF / 4.7uF / 10uF` | — | [Buy](https://www.lcsc.com/search?q=0603%20capacitor) | $0.02 | $0.09 |
-| `C15–C18, C20–C21, C24–C27, C30` | `C_0201_0603Metric` | 11 | `0.5pF–4.7uF` | — | [Buy](https://www.lcsc.com/search?q=0201%20capacitor) | $0.01 | $0.14 |
-| `R1–R4` | `R_0402_1005Metric` | 4 | `0–24` | — | [Buy](https://www.lcsc.com/search?q=0402%20resistor) | $0.01 | $0.04 |
-| `R8–R14, R16–R17` | `R_0201_0603Metric` | 9 | `2.2–4.7M` | — | [Buy](https://www.lcsc.com/search?q=0201%20resistor) | $0.01 | $0.09 |
+| `U1` | `Nordic_AQFN-73-1EP_7x7mm_P0.5mm` | 1 | `nRF52840-QIAA-R` | `C190794` | [Buy](https://www.digikey.in/en/products/detail/nordic-semiconductor-asa/NRF52840-QIAA-R/8595561) | $5.64 | $5.64 |
+| `U2` | `WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A` | 1 | `BQ25185DLHR` | `C19725033` | [Buy](https://www.digikey.in/en/products/result?keywords=BQ25185DLHR) | $1.57 | $1.57 |
+| `U3` | `TI_DQN0004A_X2SON-4_1x1mm_P0.65mm` | 1 | `TPS7A0230PDQNR` | `C2867950` | [Buy](https://www.digikey.in/en/products/result?keywords=TPS7A0230PDQNR) | $0.95 | $0.95 |
+| `U6` | `SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR` | 1 | `TPS22917DBVT` | `C2680344` | [Buy](https://www.digikey.in/en/products/result?keywords=TPS22917DBVT) | $0.22 | $0.22 |
+| `D1` | `USON-10_L2.5-W1.0-P0.50-BL` | 1 | `TPD4E05U06DQAR` | `C138714` | [Buy](https://www.digikey.in/en/products/result?keywords=TPD4E05U06DQAR) | $0.07 | $0.07 |
+| `L1` | `ANT-SMD_L3.2-W1.6` | 1 | `2450AT18A0100001E` | `C17430588` | [Buy](https://www.digikey.in/en/products/result?keywords=2450AT18A0100001E) | $0.80 | $0.80 |
+| `J1` | `FFC-SMD_10P-P0.50_FH34SRJ-10S-0.5SH` | 1 | `FH34SRJ-10S-0.5SH(50)` | `C324723` | [Buy](https://www.digikey.in/en/products/result?keywords=FH34SRJ-10S-0.5SH%2850%29) | $0.35 | $0.35 |
+| `USB1` | `USB-C-SMD_TYPE-C-16P-CB0.8-073` | 1 | `TYPE-C 16P CB0.8 073` *(alt: `USB4500-03-0-A`)* | `C2906289` | [Buy](https://www.digikey.in/en/products/result?keywords=USB4500-03-0-A) | $0.25 | $0.25 |
+| `X1` | `CRYSTAL-SMD_4P-L1.6-W1.2-BL` | 1 | `ECS-320-CDX-2152` | `C5686354` | [Buy](https://www.digikey.in/en/products/result?keywords=ECS-320-CDX-2152) | $0.45 | $0.45 |
+| `U4` | `CRYSTAL-SMD_L1.2-W1.0` | 1 | `ECS-.327-9-1210-TR` | `C2450044` | [Buy](https://www.digikey.in/en/products/result?keywords=ECS-.327-9-1210-TR) | $0.55 | $0.55 |
+| `SW1` | `KEY-SMD_B3U-1000PM` | 1 | `B3U-1000P` | `C231329` | [Buy](https://www.digikey.in/en/products/detail/aratas-formerly-omron-components/B3U-1000P/1815595) | $0.30 | $0.30 |
+| `4.7nH1, 10uF1` | `0603` | 2 | `4.7nH` (`MLG0603P4N7HT000`) / `10uH` (`MLZ1608N100LT000`) | — | [4.7nH](https://www.digikey.in/en/products/result?keywords=MLG0603P4N7HT000) / [10uH](https://www.digikey.in/en/products/result?keywords=MLZ1608N100LT000) | $0.05 | $0.10 |
+| `15nH1` | `0402` | 1 | `15nH` (`AIMC-0402-15NJ-T`) | — | [Buy](https://www.digikey.in/en/products/result?keywords=AIMC-0402-15NJ-T) | $0.04 | $0.04 |
+| `C1, C6–C14, C23, C29` | `C_0402_1005Metric` | 12 | `47nF–4.7uF / 100pF` | — | [Buy](https://www.digikey.in/en/products/filter/ceramic-capacitors/60) | $0.01 | $0.14 |
+| `C2–C5` | `C_0603_1608Metric` | 4 | `1uF / 4.7uF / 10uF` | — | [Buy](https://www.digikey.in/en/products/filter/ceramic-capacitors/60) | $0.02 | $0.09 |
+| `C15–C18, C20–C21, C24–C27, C30` | `C_0201_0603Metric` | 11 | `0.5pF–4.7uF` | — | [Buy](https://www.digikey.in/en/products/filter/ceramic-capacitors/60) | $0.01 | $0.14 |
+| `R1–R4` | `R_0402_1005Metric` | 4 | `0–24` | — | [Buy](https://www.digikey.in/en/products/filter/chip-resistor-surface-mount/52) | $0.01 | $0.04 |
+| `R8–R14, R16–R17` | `R_0201_0603Metric` | 9 | `2.2–4.7M` | — | [Buy](https://www.digikey.in/en/products/filter/chip-resistor-surface-mount/52) | $0.01 | $0.09 |
 | | | | | | | GRAND TOTAL (PCBA) | $11.80 |
 
-*(Sharp `LS011B7DH03` display panel is sourced separately and plugs into `J1`.)*
+*(Sharp `LS011B7DH03` display panel is sourced separately and plugs into `J1`. Links point to [DigiKey India](https://www.digikey.in) for easy single-unit / Cut-Tape sourcing in India; `USB1` uses LCSC `C2906289` on the PCB footprint, with GCT `USB4500-03-0-A` listed as the closest 16-pin 0.8 mm mid-mount DigiKey equivalent—verify pad alignment before swapping.)*
 
 ## Source Files & Production
 
 - **KiCad 10 Project:** [`/hardware/pcb/`](./hardware/pcb/) (`pcb.kicad_sch`, `pcb.kicad_pcb`, `pcb.kicad_pro`, `pcb.kicad_dru`)
 - **Production Files:** [`/production/`](./production/)
   - [`kyro-gerbers.zip`](./production/kyro-gerbers.zip) & [`/production/gerbers/`](./production/gerbers/) — 4-layer Gerbers, PTH/NPTH Excellon drills, drill maps, and `pcb-job.gbrjob`
-  - [`/production/assembly/`](./production/assembly/) — [`kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv), [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv), [`BOM.csv`](./production/assembly/BOM.csv), and [`kyro-schematic.pdf`](./production/assembly/kyro-schematic.pdf)
+  - [`/production/assembly/`](./production/assembly/) — [`kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv), [`kyro-BOM-semikart.csv`](./production/assembly/kyro-BOM-semikart.csv), [`semikart-search-parts.txt`](./production/assembly/semikart-search-parts.txt), [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv), [`BOM.csv`](./production/assembly/BOM.csv), and [`kyro-schematic.pdf`](./production/assembly/kyro-schematic.pdf)
   - [`/production/3d/`](./production/3d/) — Full board STEP ([`kyro-pcb.step`](./production/3d/kyro-pcb.step)) and printable display cradle ([`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl))
   - [`kyro-drc-report.json`](./production/kyro-drc-report.json) — KiCad DRC output (`0` DRC errors, `0` unconnected items)
 - **Libraries & 3D Models:** [`/libs/`](./libs/)
