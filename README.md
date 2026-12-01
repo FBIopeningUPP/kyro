@@ -115,6 +115,7 @@ Full Fabricate-ready BOM CSV is in [BOM.csv](./BOM.csv) (identical copy in [`pro
   - [`/production/assembly/`](./production/assembly/) — [`BOM.csv`](./production/assembly/BOM.csv), [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv), and [`kyro-schematic.pdf`](./production/assembly/kyro-schematic.pdf)
   - [`/production/3d/`](./production/3d/) — Full assembly STEP ([`kyro-full-assembly.step`](./production/3d/kyro-full-assembly.step)), bare PCB+electronics STEP ([`kyro-pcb.step`](./production/3d/kyro-pcb.step)), and printable display cradle ([`Sharp_LS011B7DH03_Bracket.step`](./production/3d/Sharp_LS011B7DH03_Bracket.step), [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl))
   - [`kyro-drc-report.json`](./production/kyro-drc-report.json) — KiCad DRC output (`0` DRC errors, `0` unconnected items)
+- **Firmware (bringup, untested):** [`/firmware/`](./firmware/) — Minimal `embassy-nrf` Rust crate for `nRF52840` + `Sharp LS011B7DH03` (`src/main.rs`)
 - **Libraries & 3D Models:** [`/libs/`](./libs/)
 - **Renders & Layer Views:** [`/image/`](./image/) and [`/image/layers/`](./image/layers/)
 
