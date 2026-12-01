@@ -6492,6 +6492,122 @@
 			)
 			(embedded_fonts no)
 		)
+	
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "USB-C and ESD protection"
 		(exclude_from_sim no)
@@ -18001,6 +18117,431 @@
 			(project "pcb"
 				(path "/ea5e32fd-213f-46d9-9e40-43570e38dc7a"
 					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Resistor_AKL:R_0201")
+		(at 337.82 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d101be71-d755-4dc3-8ae6-56a04075ce15")
+		(property "Reference" "R17"
+			(at 341.884 68.326 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(property "Value" "10k"
+			(at 339.852 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(property "Footprint" "kyro:R_0201_0603Metric_NoSilk"
+			(at 337.82 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(property "Datasheet" ""
+			(at 337.82 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(property "Description" "SMD 0201 Chip Resistor, European Symbol, Alternate KiCad Library"
+			(at 337.82 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(pin "1" (uuid "ee41a028-67c2-4324-b153-c32ea07ea28c"))
+		(pin "2" (uuid "6429b3f3-2476-4a24-93b4-0a4d5bf092e9"))
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 337.82 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1e166ee-f5ea-409e-a7e8-8937d315fa11")
+		(property "Reference" "#PWR40"
+			(at 337.82 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(property "Value" "GND"
+			(at 337.82 78.74 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects (font (size 1 1)))
+		)
+		(property "Footprint" ""
+			(at 337.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(property "Datasheet" ""
+			(at 337.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(property "Description" ""
+			(at 337.82 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(pin "1" (uuid "a3e5c210-ee0c-40c3-b649-59379df46f4b"))
+	)
+	(symbol
+		(lib_id "PCM_Capacitor_AKL:C_0201")
+		(at 77.47 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c86f703-e2a9-471b-bfd6-38b70f75c18f")
+		(property "Reference" "C30"
+			(at 80.01 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)) (justify left))
+		)
+		(property "Value" "4.7uF"
+			(at 80.01 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+			(at 78.4352 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(property "Datasheet" ""
+			(at 77.47 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(property "Description" "SMD 0201 MLCC capacitor, Alternate KiCad Library"
+			(at 77.47 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(pin "1" (uuid "13e0dc9e-096e-4d51-b799-5d9875acdd21"))
+		(pin "2" (uuid "b108e5b7-cbcc-402c-8437-3eadbc36e47e"))
+	)
+	(symbol
+		(lib_id "PCM_SparkFun-PowerSymbol:GND")
+		(at 77.47 38.1 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58eb1839-80d2-44db-806d-3a48822a781a")
+		(property "Reference" "#PWR41"
+			(at 77.47 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(property "Value" "GND"
+			(at 77.47 34.29 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects (font (size 1 1)))
+		)
+		(property "Footprint" ""
+			(at 77.47 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(property "Datasheet" ""
+			(at 77.47 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(property "Description" ""
+			(at 77.47 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
+		(pin "1" (uuid "b19973ec-8267-491a-908f-e7e8ae0ca2ba"))
+	)
+	(wire
+		(pts (xy 337.82 62.23) (xy 337.82 64.77))
+		(stroke (width 0) (type default))
+		(uuid "9ab34922-e904-4a3b-86a3-b9d10b9d6734")
+	)
+	(wire
+		(pts (xy 337.82 72.39) (xy 337.82 74.93))
+		(stroke (width 0) (type default))
+		(uuid "07fdd654-00b8-45a4-8ed6-2f7d3f31900f")
+	)
+	(wire
+		(pts (xy 77.47 49.53) (xy 77.47 53.34))
+		(stroke (width 0) (type default))
+		(uuid "36d8115a-8add-48f2-919f-f5582b3a164d")
+	)
+	(wire
+		(pts (xy 77.47 38.1) (xy 77.47 41.91))
+		(stroke (width 0) (type default))
+		(uuid "bf3d32b3-149d-43a9-ba20-58c59241ca92")
+	)
+	(global_label "DECUSB"
+		(shape bidirectional)
+		(at 77.47 51.435 90)
+		(fields_autoplaced yes)
+		(effects (font (size 1 1)) (justify left))
+		(uuid "7f52a322-9f48-4dc8-a1f1-43c1a2e22990")
+	)
+	(no_connect
+		(at 46.99 243.84)
+		(uuid "faca8441-7c2d-4c96-b089-e17997efa4bf")
+	)
+	(no_connect
+		(at 72.39 246.38)
+		(uuid "f5eed512-928e-4c0b-8964-c2622dd496c9")
+	)
+	(no_connect
+		(at 115.57 83.82)
+		(uuid "bbcca839-f48f-4935-9ef7-0ed4489d2f50")
+	)
+	(no_connect
+		(at 115.57 86.36)
+		(uuid "979e6c93-2bdd-4a1b-bfb7-b8852b2e9076")
+	)
+	(no_connect
+		(at 115.57 162.56)
+		(uuid "6f21e049-34b0-41d5-81ec-75c7db930a41")
+	)
+	(no_connect
+		(at 115.57 165.1)
+		(uuid "3525f582-d7ee-42fd-ae64-64a6cbe933e8")
+	)
+	(no_connect
+		(at 115.57 167.64)
+		(uuid "872d0e38-5fac-47ac-8a5b-45e563f094a2")
+	)
+	(no_connect
+		(at 115.57 170.18)
+		(uuid "0543a52b-59ee-41ca-ae1a-a0db057a087a")
+	)
+	(no_connect
+		(at 115.57 172.72)
+		(uuid "93bb5f6e-1952-49a0-97af-da40854c109b")
+	)
+	(no_connect
+		(at 115.57 175.26)
+		(uuid "4067b780-5d92-43bb-a146-08efc80280ac")
+	)
+	(no_connect
+		(at 115.57 177.8)
+		(uuid "3be4eb51-b58f-40f5-9460-c8d05b53bca2")
+	)
+	(no_connect
+		(at 115.57 180.34)
+		(uuid "1f121970-61a9-4789-b97b-1465397610a4")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 82.55 53.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "038a7507-342f-4072-a301-e55d5cc24c6b")
+		(property "Reference" "#FLG01"
+			(at 82.55 55.245000000000005 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 82.55 57.150000000000006 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 82.55 53.34 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 82.55 53.34 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "2ea69b10-2b05-4095-92ea-46b5815accf7"))
+		(instances
+			(project "pcb"
+				(path "/ea5e32fd-213f-46d9-9e40-43570e38dc7a"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 87.63 53.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "64cbe135-8876-48c3-9f49-934cd6d7cb4d")
+		(property "Reference" "#FLG02"
+			(at 87.63 55.245000000000005 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 87.63 57.150000000000006 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 87.63 53.34 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 87.63 53.34 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "f1155ad4-7ab5-43bb-a07e-1a6dfcd8054a"))
+		(instances
+			(project "pcb"
+				(path "/ea5e32fd-213f-46d9-9e40-43570e38dc7a"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 189.23 140.97 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7c4a127a-0889-4c7d-8056-367840a50cae")
+		(property "Reference" "#FLG03"
+			(at 189.23 142.875 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 189.23 144.78 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 189.23 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 189.23 140.97 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "49cbfab0-e30a-4d8e-b5a7-58a492e377b0"))
+		(instances
+			(project "pcb"
+				(path "/ea5e32fd-213f-46d9-9e40-43570e38dc7a"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 287.02 69.85 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a6919787-737f-4d32-8127-9879c8caae9d")
+		(property "Reference" "#FLG04"
+			(at 287.02 71.755 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 287.02 73.66 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" ""
+			(at 287.02 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 287.02 69.85 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "69124cb1-72f3-481e-8de9-6dc0ce1fc50b"))
+		(instances
+			(project "pcb"
+				(path "/ea5e32fd-213f-46d9-9e40-43570e38dc7a"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)

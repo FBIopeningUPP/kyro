@@ -25,8 +25,6 @@ I didn't want to make the board twice as big just to fit a screen next to the ch
 
 ![All PCB Layers Overview](./image/layers/all_layers_overview.png)
 
-![4-Layer Copper X-Ray](./image/layers/copper_xray_composite.png)
-
 <details>
 <summary>Copper Layers (Full Res)</summary>
 
@@ -62,10 +60,10 @@ Full CSV is in [BOM.csv](./BOM.csv) (and the JLCPCB-ready one is in [`production
 | `15nH1` | `0402` | 1 | `15nH` | — | [Buy](https://www.lcsc.com/search?q=0402%2015nH) | $0.04 | $0.04 |
 | `C1, C6–C14, C23, C29` | `C_0402_1005Metric` | 12 | `47nF–4.7uF / 100pF` | — | [Buy](https://www.lcsc.com/search?q=0402%20capacitor) | $0.01 | $0.14 |
 | `C2–C5` | `C_0603_1608Metric` | 4 | `1uF / 4.7uF / 10uF` | — | [Buy](https://www.lcsc.com/search?q=0603%20capacitor) | $0.02 | $0.09 |
-| `C15–C18, C20–C21, C24–C27` | `C_0201_0603Metric` | 10 | `0.5pF–1uF` | — | [Buy](https://www.lcsc.com/search?q=0201%20capacitor) | $0.01 | $0.12 |
+| `C15–C18, C20–C21, C24–C27, C30` | `C_0201_0603Metric` | 11 | `0.5pF–4.7uF` | — | [Buy](https://www.lcsc.com/search?q=0201%20capacitor) | $0.01 | $0.14 |
 | `R1–R4` | `R_0402_1005Metric` | 4 | `0–24` | — | [Buy](https://www.lcsc.com/search?q=0402%20resistor) | $0.01 | $0.04 |
-| `R8–R14, R16` | `R_0201_0603Metric` | 8 | `2.2–4.7M` | — | [Buy](https://www.lcsc.com/search?q=0201%20resistor) | $0.01 | $0.08 |
-| | | | | | | GRAND TOTAL (PCBA) | $11.77 |
+| `R8–R14, R16–R17` | `R_0201_0603Metric` | 9 | `2.2–4.7M` | — | [Buy](https://www.lcsc.com/search?q=0201%20resistor) | $0.01 | $0.09 |
+| | | | | | | GRAND TOTAL (PCBA) | $11.80 |
 
 *(Sharp `LS011B7DH03` display panel is sourced separately and plugs into `J1`.)*
 
@@ -76,7 +74,7 @@ Full CSV is in [BOM.csv](./BOM.csv) (and the JLCPCB-ready one is in [`production
   - [`kyro-gerbers.zip`](./production/kyro-gerbers.zip) & [`/production/gerbers/`](./production/gerbers/) — 4-layer Gerbers, PTH/NPTH Excellon drills, drill maps, and `pcb-job.gbrjob`
   - [`/production/assembly/`](./production/assembly/) — [`kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv), [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv), [`BOM.csv`](./production/assembly/BOM.csv), and [`kyro-schematic.pdf`](./production/assembly/kyro-schematic.pdf)
   - [`/production/3d/`](./production/3d/) — Full board STEP ([`kyro-pcb.step`](./production/3d/kyro-pcb.step)) and printable display cradle ([`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl))
-  - [`kyro-drc-report.json`](./production/kyro-drc-report.json) — KiCad DRC output (`0` unconnected items)
+  - [`kyro-drc-report.json`](./production/kyro-drc-report.json) — KiCad DRC output (`0` DRC errors, `0` unconnected items)
 - **Libraries & 3D Models:** [`/libs/`](./libs/)
 - **Renders & Layer Views:** [`/image/`](./image/) and [`/image/layers/`](./image/layers/)
 
@@ -89,6 +87,6 @@ Full CSV is in [BOM.csv](./BOM.csv) (and the JLCPCB-ready one is in [`production
 ## Sanity Checks
 
 - ESD protection (`TPD4E05U06`) on the USB lines (`USB_P`, `USB_N`, `CC1`, `CC2`) plus `5.1 kΩ` CC resistors (`R13`, `R14`) so USB-C actually enumerates.
-- 3×3 GND via grid under the `nRF52840` center pad, via fence along the `2.4 GHz` trace out to `L1`, and 4-layer GND stitching everywhere (`0` unconnected items in DRC).
-- `BQ25185` Li-Ion charger + `TPS7A0230` 3.0 V LDO + `TPS22917` display power switch (`LCD_3V0`) + `BAT_ADC` divider to check battery voltage.
+- 3×3 GND via grid under the `nRF52840` center pad, via fence along the `2.4 GHz` trace out to `L1`, `6.5 × 6.5 mm` all-layer copper keepout under the `2450AT18A0100001E` chip antenna, and 4-layer GND stitching (`0` DRC errors, `0` unconnected items).
+- `BQ25185` Li-Ion charger (with fixed `10 kΩ` `R17` on `TS/MR` so no external thermistor is required) + `TPS7A0230` 3.0 V LDO + `TPS22917` display power switch (`LCD_3V0`) + `4.7 µF` `DECUSB` decoupling (`C30`) + `BAT_ADC` divider to check battery voltage.
 - Display bracket clears all the tall parts underneath, leaves the `J1` latch reachable, and doesn't get in the way of the 38 side pads.

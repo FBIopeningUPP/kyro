@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-02T01:56:55",
+    "date": "2026-12-02T02:57:21",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -33,190 +33,6 @@
     "source": "pcb.kicad_pcb",
     "unconnected_items": [],
     "violations": [
-        {
-            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.1143 mm)",
-            "items": [
-                {
-                    "description": "Segment of U1 on F.Silkscreen",
-                    "pos": {
-                        "x": 124.14,
-                        "y": 91.52
-                    },
-                    "uuid": "5d256085-7391-44d5-bee4-3fc3aef608e7"
-                },
-                {
-                    "description": "Circle of U6 on F.Silkscreen",
-                    "pos": {
-                        "x": 124.19,
-                        "y": 97.9
-                    },
-                    "uuid": "a1db9f0c-ddcc-4b8f-a306-3a5c70efa770"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.1100 mm)",
-            "items": [
-                {
-                    "description": "Segment of U1 on F.Silkscreen",
-                    "pos": {
-                        "x": 124.14,
-                        "y": 97.61
-                    },
-                    "uuid": "6ba6b859-44da-471a-9fb3-411accb6cd20"
-                },
-                {
-                    "description": "Circle of U6 on F.Silkscreen",
-                    "pos": {
-                        "x": 124.19,
-                        "y": 97.9
-                    },
-                    "uuid": "a1db9f0c-ddcc-4b8f-a306-3a5c70efa770"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0335 mm)",
-            "items": [
-                {
-                    "description": "Segment of J1 on F.Silkscreen",
-                    "pos": {
-                        "x": 124.25,
-                        "y": 100.37
-                    },
-                    "uuid": "607d3d3b-9c7b-4b88-8590-06b95e250d3e"
-                },
-                {
-                    "description": "Segment of U6 on F.Silkscreen",
-                    "pos": {
-                        "x": 124.09,
-                        "y": 100.2
-                    },
-                    "uuid": "82cd84dd-be46-42fb-9b50-cadcedfb43ba"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0335 mm)",
-            "items": [
-                {
-                    "description": "Segment of U6 on F.Silkscreen",
-                    "pos": {
-                        "x": 124.09,
-                        "y": 100.2
-                    },
-                    "uuid": "82cd84dd-be46-42fb-9b50-cadcedfb43ba"
-                },
-                {
-                    "description": "Segment of J1 on F.Silkscreen",
-                    "pos": {
-                        "x": 124.25,
-                        "y": 100.37
-                    },
-                    "uuid": "ce8e3ed3-74d0-4943-b7b1-ff21e55284fb"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.1100 mm)",
-            "items": [
-                {
-                    "description": "Segment of C14 on F.Silkscreen",
-                    "pos": {
-                        "x": 123.91,
-                        "y": 95.407836
-                    },
-                    "uuid": "2429ff34-254c-4b22-b3ec-a60eaf731359"
-                },
-                {
-                    "description": "Segment of U1 on F.Silkscreen",
-                    "pos": {
-                        "x": 124.14,
-                        "y": 91.52
-                    },
-                    "uuid": "5d256085-7391-44d5-bee4-3fc3aef608e7"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0800 mm)",
-            "items": [
-                {
-                    "description": "Segment of C11 on F.Silkscreen",
-                    "pos": {
-                        "x": 130.56,
-                        "y": 89.337836
-                    },
-                    "uuid": "1cd60466-1d99-4b87-8570-13af89d90727"
-                },
-                {
-                    "description": "Segment of C10 on F.Silkscreen",
-                    "pos": {
-                        "x": 130.36,
-                        "y": 89.322836
-                    },
-                    "uuid": "4074a05d-227c-4618-9873-bcd29a3e9dfe"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Polygon of U2 on F.Silkscreen",
-                    "pos": {
-                        "x": 125.465473,
-                        "y": 82.856949
-                    },
-                    "uuid": "963a0748-5411-4100-aa45-bd4bbd175f0f"
-                },
-                {
-                    "description": "Pad 1 [SYS] of C2 on F.Cu",
-                    "pos": {
-                        "x": 125.05,
-                        "y": 83.225
-                    },
-                    "uuid": "ea05af34-b1f0-4f12-9876-9c6d81c20eff"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
-        {
-            "description": "Silkscreen clipped by solder mask",
-            "items": [
-                {
-                    "description": "Footprint text of J2 (36)",
-                    "pos": {
-                        "x": 134.25,
-                        "y": 77.2
-                    },
-                    "uuid": "c61d545c-2570-4234-8694-54783bccefb9"
-                },
-                {
-                    "description": "PTH pad 0 [GND] of USB1",
-                    "pos": {
-                        "x": 133.35,
-                        "y": 75.64
-                    },
-                    "uuid": "a31e4d3e-bbf5-4cc4-8dca-d8fd5137052c"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_over_copper"
-        },
         {
             "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
             "items": [
@@ -276,6 +92,21 @@
             ],
             "severity": "warning",
             "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR' does not match copy in library 'kyro'",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 122.54,
+                        "y": 99.3
+                    },
+                    "uuid": "1ef54e8f-3d55-4e65-ba4f-73a0ef51e49e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
         },
         {
             "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
@@ -458,6 +289,21 @@
             "type": "lib_footprint_issues"
         },
         {
+            "description": "Footprint 'WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A' does not match copy in library 'kyro'",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 127.55,
+                        "y": 84.0
+                    },
+                    "uuid": "7dd15edf-cc19-4912-ab3a-253796112252"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
             "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
             "items": [
                 {
@@ -521,6 +367,21 @@
             "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
             "items": [
                 {
+                    "description": "Footprint C30",
+                    "pos": {
+                        "x": 124.6,
+                        "y": 98.35
+                    },
+                    "uuid": "9777f564-9962-4ade-a617-674db401af9a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
+            "items": [
+                {
                     "description": "Footprint C3",
                     "pos": {
                         "x": 123.55,
@@ -546,6 +407,21 @@
             ],
             "severity": "warning",
             "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'R_0201_0603Metric_NoSilk' does not match copy in library 'kyro'",
+            "items": [
+                {
+                    "description": "Footprint R17",
+                    "pos": {
+                        "x": 128.92,
+                        "y": 86.0
+                    },
+                    "uuid": "b6be1362-7fff-46dc-a4aa-16bb07efc1c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
         },
         {
             "description": "The current configuration does not include the footprint library 'Capacitor_SMD'",
