@@ -41,7 +41,7 @@ I didn't want to make the board twice as big just to fit a screen next to the ch
 
 ## Bill of Materials (BoM)
 
-Full Fabricate-ready BOM CSV is in [BOM.csv](./BOM.csv) (identical copies in [`production/assembly/BOM.csv`](./production/assembly/BOM.csv) and [`kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv)).
+Full Fabricate-ready BOM CSV is in [BOM.csv](./BOM.csv) (identical copy in [`production/assembly/BOM.csv`](./production/assembly/BOM.csv)).
 
 | Designator | Component / Description | Footprint | Qty | Order Qty (Min) | MPN | Link | Unit Price (INR) | Total (INR) |
 |---|---|---|---:|---:|---|---|---:|---:|
@@ -112,7 +112,7 @@ Full Fabricate-ready BOM CSV is in [BOM.csv](./BOM.csv) (identical copies in [`p
 - **KiCad 10 Project:** [`/hardware/pcb/`](./hardware/pcb/) (`pcb.kicad_sch`, `pcb.kicad_pcb`, `pcb.kicad_pro`, `pcb.kicad_dru`)
 - **Production Files:** [`/production/`](./production/)
   - [`kyro-gerbers.zip`](./production/kyro-gerbers.zip) & [`/production/gerbers/`](./production/gerbers/) — 4-layer Gerbers, PTH/NPTH Excellon drills, drill maps, and `pcb-job.gbrjob`
-  - [`/production/assembly/`](./production/assembly/) — [`kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv), [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv), [`BOM.csv`](./production/assembly/BOM.csv), and [`kyro-schematic.pdf`](./production/assembly/kyro-schematic.pdf)
+  - [`/production/assembly/`](./production/assembly/) — [`BOM.csv`](./production/assembly/BOM.csv), [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv), and [`kyro-schematic.pdf`](./production/assembly/kyro-schematic.pdf)
   - [`/production/3d/`](./production/3d/) — Full board STEP ([`kyro-pcb.step`](./production/3d/kyro-pcb.step)) and printable display cradle ([`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl))
   - [`kyro-drc-report.json`](./production/kyro-drc-report.json) — KiCad DRC output (`0` DRC errors, `0` unconnected items)
 - **Libraries & 3D Models:** [`/libs/`](./libs/)
@@ -121,7 +121,7 @@ Full Fabricate-ready BOM CSV is in [BOM.csv](./BOM.csv) (identical copies in [`p
 ### Build Instructions
 
 1. **Order the boards:** Upload [`/production/kyro-gerbers.zip`](./production/kyro-gerbers.zip) to [Robu.in PCB Services](https://robu.in/services) (4-layer, `0.8 mm`, HASL, `₹1,800`) or any fab supporting `0.09 mm` trace/space, `0.15 mm` min drill, and castellated holes.
-2. **Assemble:** Use [`kyro-BOM-jlcpcb.csv`](./production/assembly/kyro-BOM-jlcpcb.csv) + [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv) for PCBA, or grab a stencil and hot plate (you definitely don't want to hand-solder an `AQFN-73` and `0201`s with just an iron).
+2. **Assemble:** Use [`BOM.csv`](./production/assembly/BOM.csv) + [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv) for PCBA, or grab a stencil and hot plate (you definitely don't want to hand-solder an `AQFN-73` and `0201`s with just an iron).
 3. **Mount the screen:** Print [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl), glue the 4 feet down, plug the flex into `J1`, and pop the LCD in.
 
 ## Sanity Checks
