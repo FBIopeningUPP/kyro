@@ -2594,7 +2594,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+			(property "Footprint" "kyro:R_0201_0603Metric_NoSilk"
 				(at 0 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2813,7 +2813,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_Resistor_SMD_AKL:R_0402_1005Metric"
+			(property "Footprint" "kyro:R_0402_1005Metric_NoSilk"
 				(at 0 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11144,7 +11144,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0402_1005Metric"
+		(property "Footprint" "kyro:R_0402_1005Metric_NoSilk"
 			(at 212.09 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11224,7 +11224,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "kyro:R_0201_0603Metric_NoSilk"
 			(at 255.27 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11465,7 +11465,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0402_1005Metric"
+		(property "Footprint" "kyro:R_0402_1005Metric_NoSilk"
 			(at 308.61 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -11920,7 +11920,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0402_1005Metric"
+		(property "Footprint" "kyro:R_0402_1005Metric_NoSilk"
 			(at 196.85 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11999,7 +11999,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "kyro:R_0201_0603Metric_NoSilk"
 			(at 158.75 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -12579,7 +12579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "kyro:R_0201_0603Metric_NoSilk"
 			(at 97.79 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -13902,7 +13902,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "kyro:R_0201_0603Metric_NoSilk"
 			(at 231.14 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -14488,7 +14488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "kyro:R_0201_0603Metric_NoSilk"
 			(at 21.59 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -14756,7 +14756,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "kyro:R_0201_0603Metric_NoSilk"
 			(at 306.07 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -15471,7 +15471,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "kyro:R_0201_0603Metric_NoSilk"
 			(at 97.79 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -17617,7 +17617,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0402_1005Metric"
+		(property "Footprint" "kyro:R_0402_1005Metric_NoSilk"
 			(at 308.61 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17697,7 +17697,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "kyro:R_0201_0603Metric_NoSilk"
 			(at 321.31 201.93 0)
 			(hide yes)
 			(show_name no)
