@@ -1,18 +1,18 @@
 (kicad_symbol_lib (version 20231120) (generator kicad_symbol_editor)
-  (symbol "Kyro_Castellated_32"
+  (symbol "kyro_pad"
     (pin_names (offset 1.016))
     (exclude_from_sim no)
     (in_bom no)
     (on_board yes)
-    (property "Reference" "J" (at 0 24.13 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "Kyro_Castellated_32" (at 0 21.59 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "kyro:Kyro_Castellated_32_18x42mm_P1.60mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Reference" "J" (at 0 31.75 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "kyro_pad" (at 0 29.21 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "kyro:kyro_pad" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
     (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Description" "32 plated castellated contacts for Kyro controller PCB, 28 GPIO and duplicated 3V0/GND. All pins passive; use with the edge-cut footprint only on Kyro." (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (symbol "Kyro_Castellated_32_0_1"
-      (rectangle (start -12.7 20.32) (end 12.7 -20.32) (stroke (width 0.254) (type default)) (fill (type background)))
+    (property "Description" "Kyro: 38 plated castellated contacts, 28 GPIO, duplicated 3V0/GND, VBUS, VBAT, SYS, RESET, SWDIO and SWDCLK. Pins 1-32 unchanged." (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (symbol "kyro_pad_0_1"
+      (rectangle (start -12.7 27.94) (end 12.7 -20.32) (stroke (width 0.254) (type default)) (fill (type background)))
     )
-    (symbol "Kyro_Castellated_32_1_1"
+    (symbol "kyro_pad_1_1"
       (pin passive line (at -17.78 19.05 0) (length 5.08) (name "3V0" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.0 1.0)))))
       (pin passive line (at -17.78 16.51 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.0 1.0)))))
       (pin passive line (at -17.78 13.97 0) (length 5.08) (name "P0.02" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.0 1.0)))))
@@ -45,6 +45,12 @@
       (pin passive line (at 17.78 -13.97 180) (length 5.08) (name "P1.05" (effects (font (size 1.27 1.27)))) (number "30" (effects (font (size 1.0 1.0)))))
       (pin passive line (at 17.78 -16.51 180) (length 5.08) (name "P1.06" (effects (font (size 1.27 1.27)))) (number "31" (effects (font (size 1.0 1.0)))))
       (pin passive line (at 17.78 -19.05 180) (length 5.08) (name "P1.07" (effects (font (size 1.27 1.27)))) (number "32" (effects (font (size 1.0 1.0)))))
+      (pin passive line (at -17.78 26.67 0) (length 5.08) (name "VBUS" (effects (font (size 1.27 1.27)))) (number "33" (effects (font (size 1.0 1.0)))))
+      (pin passive line (at -17.78 24.13 0) (length 5.08) (name "VBAT" (effects (font (size 1.27 1.27)))) (number "34" (effects (font (size 1.0 1.0)))))
+      (pin passive line (at -17.78 21.59 0) (length 5.08) (name "SYS" (effects (font (size 1.27 1.27)))) (number "35" (effects (font (size 1.0 1.0)))))
+      (pin passive line (at 17.78 26.67 180) (length 5.08) (name "RESET" (effects (font (size 1.27 1.27)))) (number "36" (effects (font (size 1.0 1.0)))))
+      (pin passive line (at 17.78 24.13 180) (length 5.08) (name "SWDIO" (effects (font (size 1.27 1.27)))) (number "37" (effects (font (size 1.0 1.0)))))
+      (pin passive line (at 17.78 21.59 180) (length 5.08) (name "SWDCLK" (effects (font (size 1.27 1.27)))) (number "38" (effects (font (size 1.0 1.0)))))
     )
   )
 )

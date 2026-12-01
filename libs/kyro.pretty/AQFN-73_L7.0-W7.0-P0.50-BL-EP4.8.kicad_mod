@@ -171,7 +171,7 @@
 	(fp_line (start 3.50 3.50) (end -3.50 3.50) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -3.50 3.50) (end -3.50 -3.50) (layer F.CrtYd) (width 0.05))
 	(fp_poly (pts (xy -3.549980 3.550006) (xy -3.549980 2.999994) (xy -2.999994 3.550006) (xy -3.549980 3.550006)) (stroke (width 0) (type solid)) (fill solid) (layer "F.SilkS"))
-	(model "${KIPRJMOD}/libs/kyro.3dshapes/AQFN-73_L7.0-W7.0-H0.9-P0.50.wrl"
+	(model "${KIPRJMOD}/../../libs/kyro.3dshapes/AQFN-73_L7.0-W7.0-H0.9-P0.50.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 270))

@@ -1,0 +1,10 @@
+(version 1)
+
+(rule "RF capacitor pad spacing"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('C20') && B.memberOfFootprint('C20')) || (A.memberOfFootprint('C21') && B.memberOfFootprint('C21')))")
+    (constraint clearance (min 0.15mm)))
+
+(rule "nRF52840 outer-layer pad-to-track fanout"
+    (layer "F.Cu")
+    (condition "(A.Type == 'Pad' && A.memberOfFootprint('U1') && B.Type == 'Track') || (B.Type == 'Pad' && B.memberOfFootprint('U1') && A.Type == 'Track')")
+    (constraint clearance (min 0.10mm)))

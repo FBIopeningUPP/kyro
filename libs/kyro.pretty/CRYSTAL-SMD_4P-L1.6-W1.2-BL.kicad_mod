@@ -28,7 +28,7 @@
 	(fp_line (start -0.80 -0.60) (end 0.80 -0.60) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 0.80 -0.60) (end 0.80 0.60) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 0.80 0.60) (end -0.80 0.60) (layer F.CrtYd) (width 0.05))
-	(model "${KIPRJMOD}/libs/kyro.3dshapes/CRYSTAL-SMD_4P-L1.6-W1.2-BL.wrl"
+	(model "${KIPRJMOD}/../../libs/kyro.3dshapes/CRYSTAL-SMD_4P-L1.6-W1.2-BL.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

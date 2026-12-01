@@ -28,14 +28,14 @@
 	(pad 8 smd rect (at -1.25 -1.25 0.00) (size 0.300 0.800) (layers F.Cu F.Paste F.Mask))
 	(pad 9 smd rect (at -1.75 -1.25 0.00) (size 0.300 0.800) (layers F.Cu F.Paste F.Mask))
 	(pad 10 smd rect (at -2.25 -1.25 0.00) (size 0.300 0.800) (layers F.Cu F.Paste F.Mask))
-	(pad 11 smd rect (at -3.25 1.25 0.00) (size 0.400 0.800) (layers F.Cu F.Paste F.Mask))
-	(pad 12 smd rect (at 3.25 1.25 0.00) (size 0.400 0.800) (layers F.Cu F.Paste F.Mask))
+	(pad "" smd rect (at -3.25 1.25 0.00) (size 0.400 0.800) (layers F.Cu F.Paste F.Mask))
+	(pad "" smd rect (at 3.25 1.25 0.00) (size 0.400 0.800) (layers F.Cu F.Paste F.Mask))
 	(fp_circle (center 3.50 -1.45) (end 3.53 -1.45) (layer F.SilkS) (width 0.06))
 	(fp_line (start -3.50 1.79) (end -3.50 -1.21) (layer F.CrtYd) (width 0.05))
 	(fp_line (start -3.50 -1.21) (end 3.50 -1.21) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 3.50 -1.21) (end 3.50 1.79) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 3.50 1.79) (end -3.50 1.79) (layer F.CrtYd) (width 0.05))
-	(model "${KIPRJMOD}/libs/kyro.3dshapes/FFC-SMD_P0.50-WS-10P.wrl"
+	(model "${KIPRJMOD}/../../libs/kyro.3dshapes/FFC-SMD_P0.50-WS-10P.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

@@ -46,7 +46,7 @@
 	(fp_line (start -4.45 -1.83) (end 4.45 -1.83) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 4.45 -1.83) (end 4.45 4.67) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 4.45 4.67) (end -4.45 4.67) (layer F.CrtYd) (width 0.05))
-	(model "${KIPRJMOD}/libs/kyro.3dshapes/USB-SMD_TYPE-C16PCB1.6073/USB-SMD_TYPE-C16PCB1.6073.wrl"
+	(model "${KIPRJMOD}/../../libs/kyro.3dshapes/USB-SMD_TYPE-C16PCB1.6073/USB-SMD_TYPE-C16PCB1.6073.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 180))
