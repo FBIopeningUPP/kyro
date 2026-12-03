@@ -2,48 +2,59 @@
 
 ![Kyro Cover](./image/cover.png)
 
-Kyro is a tiny `18 × 49 mm` **nRF52840** board with a **Sharp LS011B7DH03** 1.1" memory LCD floating right over the PCB. It's a 0.8 mm 4-layer ENIG board with a mid-mount USB-C, Li-Ion charging, a 2.4 GHz chip antenna, and 38 castellated pads on the sides—so you can run it standalone or just solder the whole module straight onto another board.
+Kyro is a tiny 18 x 49 mm nRF52840 board with a 1.1 inch Sharp LS011B7DH03 memory LCD floating right on top of it. It's a 0.8 mm 4-layer board with mid-mount USB-C, Li-Ion charging, a 2.4 GHz chip antenna and 38 castellated pads on the sides so you can use it standalone or just solder it straight onto another board.
 
-I didn't want to make the board twice as big just to fit a screen next to the chip, so the Sharp glass sits on a little 3D-printed bracket right over the nRF52840 and passives. The 10-pin flex loops around the bottom into the **FH34SRJ-10S** ZIF connector, and I left the middle sides of the bracket recessed so you don't burn plastic trying to solder the side castellations. For power, a **BQ25185** takes USB-C / Li-Ion power-path into a **TPS7A0230** `3.0 V` LDO, and there's a **TPS22917** load switch on `LCD_3V0` so you can completely kill display power when sleeping.
+I didn't want to make the board twice as wide just to fit a screen next to the MCU so I stuck the Sharp glass on a little 3D-printed cradle right over the nRF52840 and passives. The 10-pin flex loops around the bottom into the ZIF connector, and I recessed the middle sides of the bracket so you don't accidentally melt plastic while soldering the castellations. Power runs from USB-C or a battery through a BQ25185 into a 3.0 V LDO with a TPS22917 load switch to shut off the screen when sleeping.
 
-## How to Use It
+## How to put it together
 
-1. **Print the bracket:** Print [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl) (SLA/MJF comes out cleanest, or 0.1 mm FDM) and tack the 4 corner feet onto the board with a tiny bit of superglue or double-sided tape.
-2. **Hook up the screen:** Flip up the latch on `J1`, slide the Sharp display's 10-pin flex in, lock it down, and drop the glass into the bracket.
-3. **Power & flash:** Plug in USB-C (`USB1`) or a 1S Li-Ion on `VBAT`, then flash it over `SWDIO` / `SWDCLK` (or USB bootloader).
-4. **Solder it onto something (optional):** All 38 side pads are on a `1.60 mm` pitch with the full pinout silkscreened on the bottom.
+1. Grab [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl) or the [Onshape doc](https://cad.onshape.com/documents/bb464bc4d12915de705d3d72/w/314e0da330b6c5d8c82403e7/e/41c206b2e5068b39419b440e?renderMode=0&uiState=6b11abd27240a714f27d281e), print it out and tack the 4 feet onto the board with a drop of superglue
+2. Pop open the latch on `J1`, slide the screen flex in and lock it back down
+3. Drop the LCD glass into the cradle
+4. Order the PCB with [`/production/kyro-gerbers.zip`](./production/kyro-gerbers.zip) on [Robu PCB Services](https://robu.in/services) (4-layer 0.8 mm HASL, 0.09 mm trace/space, 0.15 mm drill, castellated holes)
+5. Reflow it using [`BOM.csv`](./production/assembly/BOM.csv) and [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv) with a stencil and hot plate since doing an AQFN-73 and 0201s by hand is pretty rough
+6. Plug in USB-C or a 1S Li-Ion on `VBAT` and flash [`/firmware/`](./firmware/) over `SWDIO` and `SWDCLK`
 
-## Gallery
-
-### 3D Renders
+## Pictures
 
 ![Kyro Exploded View](./image/display_exploded.png)
-
-### 3D Stackup & PCB Layers
 
 ![Kyro 3D Exploded Layer Stack](./image/3d_layers.png)
 
 ![All PCB Layers Overview](./image/layers/all_layers_overview.png)
 
 <details>
-<summary>Copper Layers (Full Res)</summary>
+<summary>Copper layers full res</summary>
 
 | Layer | Preview | Layer | Preview |
 |---|---|---|---|
-| **F.Cu** (Top Copper) | ![F.Cu](./image/layers/01_F_Cu.png) | **In1.Cu** (Inner 1) | ![In1.Cu](./image/layers/02_In1_Cu.png) |
-| **In2.Cu** (Inner 2) | ![In2.Cu](./image/layers/03_In2_Cu.png) | **B.Cu** (Bottom Copper) | ![B.Cu](./image/layers/04_B_Cu.png) |
+| **F.Cu** (Top) | ![F.Cu](./image/layers/01_F_Cu.png) | **In1.Cu** (Inner 1) | ![In1.Cu](./image/layers/02_In1_Cu.png) |
+| **In2.Cu** (Inner 2) | ![In2.Cu](./image/layers/03_In2_Cu.png) | **B.Cu** (Bottom) | ![B.Cu](./image/layers/04_B_Cu.png) |
 
 </details>
 
-### Schematic
-
 ![Kyro Schematic](./image/schematic.png)
 
-## Bill of Materials (BoM)
+## Files and CAD
 
-Full Fabricate-ready BOM CSV is in [BOM.csv](./BOM.csv) (identical copy in [`production/assembly/BOM.csv`](./production/assembly/BOM.csv)).
+- **Onshape 3D CAD:** [Kyro Assembly on Onshape](https://cad.onshape.com/documents/bb464bc4d12915de705d3d72/w/314e0da330b6c5d8c82403e7/e/41c206b2e5068b39419b440e?renderMode=0&uiState=6b11abd27240a714f27d281e)
+- **3D Models:** [`/production/3d/`](./production/3d/) with [`kyro-full-assembly.step`](./production/3d/kyro-full-assembly.step), [`kyro-pcb.step`](./production/3d/kyro-pcb.step), [`Sharp_LS011B7DH03_Bracket.step`](./production/3d/Sharp_LS011B7DH03_Bracket.step) and [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl)
+- **KiCad 10 files:** [`/hardware/pcb/`](./hardware/pcb/) (`pcb.kicad_sch`, `pcb.kicad_pcb`, `pcb.kicad_pro`, `pcb.kicad_dru`)
+- **Production files:** [`/production/`](./production/), [`kyro-gerbers.zip`](./production/kyro-gerbers.zip), [`/production/gerbers/`](./production/gerbers/), [`/production/assembly/`](./production/assembly/) (`BOM.csv`, `kyro-CPL-pos.csv`, [`kyro-schematic.pdf`](./production/assembly/kyro-schematic.pdf)) and [`kyro-drc-report.json`](./production/kyro-drc-report.json) (0 DRC errors, 0 unconnected items)
+- **Firmware:** [`/firmware/`](./firmware/) minimal `embassy-nrf` bringup for the nRF52840 and Sharp LCD (`src/main.rs`, untested)
+- **Libraries and renders:** [`/libs/`](./libs/), [`/image/`](./image/) and [`/image/layers/`](./image/layers/)
 
-| Designator | Component / Description | Footprint | Qty | Order Qty (Min) | MPN | Link | Unit Price (INR) | Total (INR) |
+## Quick hardware notes
+
+- USB data and CC lines go through a `TPD4E05U06` ESD chip with `5.1 kΩ` CC pulldowns (`R13`, `R14`) so USB-C works properly
+- 3x3 GND via grid under the `nRF52840` center pad, via fence along the `2.4 GHz` trace out to `L1`, a `6.5 x 6.5 mm` copper keepout under the antenna and 4-layer ground stitching everywhere
+- Fixed `10 kΩ` resistor (`R17`) on `BQ25185` `TS/MR` so it charges fine without an external thermistor, `C30` on `DECUSB` (`4.7 uF`) and `R10`/`R11` to check battery voltage on `BAT_ADC`
+
+## BOM
+
+Main CSV is [`BOM.csv`](./BOM.csv) and copied identically to [`production/assembly/BOM.csv`](./production/assembly/BOM.csv).
+
+| Designator | Part | Footprint | Qty | Order Qty (Min) | MPN | Link | Unit Price (INR) | Total (INR) |
 |---|---|---|---:|---:|---|---|---:|---:|
 | `U1` | nRF52840-QIAA-R | `Nordic_AQFN-73-1EP_7x7mm_P0.5mm` | 1 | 1 | `NRF52840-QIAA-R` | [Link](https://www.digikey.in/en/products/detail/nordic-semiconductor-asa/NRF52840-QIAA-R/8595561) | ₹1483.51 | ₹1483.51 |
 | `U2` | BQ25185DLHR | `WSON-10_L2.2-W2.0-P0.40-BL-EP_TI_DLH0010A` | 1 | 1 | `BQ25185DLHR` | [Link](https://www.digikey.in/en/products/result?keywords=BQ25185DLHR) | ₹412.96 | ₹412.96 |
@@ -84,50 +95,11 @@ Full Fabricate-ready BOM CSV is in [BOM.csv](./BOM.csv) (identical copy in [`pro
 | `R11` | 680k Resistor 0201 | `R_0201_0603Metric` | 1 | 10 | `RC0201FR-07680KL` | [Link](https://www.digikey.in/en/products/result?keywords=RC0201FR-07680KL) | ₹2.63 | ₹2.63 |
 | `R12,R17` | 10k Resistor 0201 | `R_0201_0603Metric` | 2 | 2 | `RC0201FR-0710KL` | [Link](https://www.digikey.in/en/products/result?keywords=RC0201FR-0710KL) | ₹2.63 | ₹5.26 |
 | `R16` | 2.2 Ohm Resistor 0201 | `R_0201_0603Metric` | 1 | 10 | `RC0201FR-072R2L` | [Link](https://www.digikey.in/en/products/result?keywords=RC0201FR-072R2L) | ₹2.63 | ₹2.63 |
-| `DISP1` | Sharp LS011B7DH03 1.08in Memory LCD (backorder/wait for source) | `Sharp_LS011B7DH03` | 1 | 1 | `LS011B7DH03` | [Link](https://www.digikey.in/en/products/result?keywords=LS011B7DH03) | ₹700.00 | ₹700.00 |
-| `MECH1` | 3D-Printed Display Bracket (PLA/Resin Filament pro-rated) | `Custom_3D_Print` | 1 | 1 | `Sharp_LS011B7DH03_Bracket` | [Link](https://printlegion.hackclub.com/) | ₹10.00 | ₹10.00 |
+| `DISP1` | Sharp LS011B7DH03 1.08in Memory LCD | `Sharp_LS011B7DH03` | 1 | 1 | `LS011B7DH03` | [Link](https://www.digikey.in/en/products/result?keywords=LS011B7DH03) | ₹700.00 | ₹700.00 |
+| `MECH1` | 3D-Printed Display Bracket (filament) | `Custom_3D_Print` | 1 | 1 | `Sharp_LS011B7DH03_Bracket` | [Link](https://printlegion.hackclub.com/) | ₹10.00 | ₹10.00 |
 | `PCB1` | 4-Layer HASL PCB Fabrication (Robu.in) | `18x49x0.8mm_4L_HASL` | 1 | 1 | `KYRO-4L-HASL` | [Link](https://robu.in/services) | ₹1800.00 | ₹1800.00 |
 | — | GST (18% on LionCircuits Parts Kit) | — | 1 | 1 | `GST-18PCT` | [Link](https://www.lioncircuits.com/) | ₹558.68 | ₹558.68 |
-| — | Shipping (LionCircuits Parts Kit - Free) | — | 1 | 1 | `SHIPPING` | [Link](https://www.lioncircuits.com/) | ₹0.00 | ₹0.00 |
+| — | Shipping (LionCircuits Parts Kit) | — | 1 | 1 | `SHIPPING` | [Link](https://www.lioncircuits.com/) | ₹0.00 | ₹0.00 |
 | | | | | | | **Total including shipping** | | **₹6,172.45** |
 
-### Cost Summary (1-Board Kit — India Sourcing)
-
-| Line Item | Amount |
-|---|---:|
-| Electronic Components (LionCircuits — 1 board) | ₹3,103.77 |
-| Shipping (LionCircuits Parts Kit) | Free (₹0.00) |
-| Subtotal (Parts + Shipping) | ₹3,103.77 |
-| GST (18% on Parts Kit) | ₹558.68 |
-| *LionCircuits Parts Order Total* | *₹3,662.00* |
-| 4-Layer HASL PCB Fabrication ([Robu.in](https://robu.in/services)) | ₹1,800.00 |
-| Sharp `LS011B7DH03` Memory LCD ([DigiKey India](https://www.digikey.in/en/products/result?keywords=LS011B7DH03)) | ₹700.00 |
-| 3D-Printed Display Bracket ([Printing Legion](https://printlegion.hackclub.com/) / pro-rated filament) | ₹10.00 |
-| **Total including shipping** | **₹6,172.45** |
-
-*(All electronic part links point to [DigiKey India](https://www.digikey.in) for sourcing in India. `USB1` uses LCSC `C2906289` pad geometry on the PCB footprint, with GCT `USB4500-03-0-A` listed as the 16-pin 0.8 mm mid-mount DigiKey equivalent—verify pad alignment before soldering.)*
-
-## Source Files & Production
-
-- **KiCad 10 Project:** [`/hardware/pcb/`](./hardware/pcb/) (`pcb.kicad_sch`, `pcb.kicad_pcb`, `pcb.kicad_pro`, `pcb.kicad_dru`)
-- **Production Files:** [`/production/`](./production/)
-  - [`kyro-gerbers.zip`](./production/kyro-gerbers.zip) & [`/production/gerbers/`](./production/gerbers/) — 4-layer Gerbers, PTH/NPTH Excellon drills, drill maps, and `pcb-job.gbrjob`
-  - [`/production/assembly/`](./production/assembly/) — [`BOM.csv`](./production/assembly/BOM.csv), [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv), and [`kyro-schematic.pdf`](./production/assembly/kyro-schematic.pdf)
-  - [`/production/3d/`](./production/3d/) — Full assembly STEP ([`kyro-full-assembly.step`](./production/3d/kyro-full-assembly.step)), bare PCB+electronics STEP ([`kyro-pcb.step`](./production/3d/kyro-pcb.step)), and printable display cradle ([`Sharp_LS011B7DH03_Bracket.step`](./production/3d/Sharp_LS011B7DH03_Bracket.step), [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl))
-  - [`kyro-drc-report.json`](./production/kyro-drc-report.json) — KiCad DRC output (`0` DRC errors, `0` unconnected items)
-- **Firmware (bringup, untested):** [`/firmware/`](./firmware/) — Minimal `embassy-nrf` Rust crate for `nRF52840` + `Sharp LS011B7DH03` (`src/main.rs`)
-- **Libraries & 3D Models:** [`/libs/`](./libs/)
-- **Renders & Layer Views:** [`/image/`](./image/) and [`/image/layers/`](./image/layers/)
-
-### Build Instructions
-
-1. **Order the boards:** Upload [`/production/kyro-gerbers.zip`](./production/kyro-gerbers.zip) to [Robu.in PCB Services](https://robu.in/services) (4-layer, `0.8 mm`, HASL, `₹1,800`) or any fab supporting `0.09 mm` trace/space, `0.15 mm` min drill, and castellated holes.
-2. **Assemble:** Use [`BOM.csv`](./production/assembly/BOM.csv) + [`kyro-CPL-pos.csv`](./production/assembly/kyro-CPL-pos.csv) for PCBA, or grab a stencil and hot plate (you definitely don't want to hand-solder an `AQFN-73` and `0201`s with just an iron).
-3. **Mount the screen:** Print [`Sharp_LS011B7DH03_Bracket.stl`](./production/3d/Sharp_LS011B7DH03_Bracket.stl), glue the 4 feet down, plug the flex into `J1`, and pop the LCD in.
-
-## Sanity Checks
-
-- ESD protection (`TPD4E05U06`) on the USB lines (`USB_P`, `USB_N`, `CC1`, `CC2`) plus `5.1 kΩ` CC resistors (`R13`, `R14`) so USB-C actually enumerates.
-- 3×3 GND via grid under the `nRF52840` center pad, via fence along the `2.4 GHz` trace out to `L1`, `6.5 × 6.5 mm` all-layer copper keepout under the `2450AT18A0100001E` chip antenna, and 4-layer GND stitching (`0` DRC errors, `0` unconnected items).
-- `BQ25185` Li-Ion charger (with fixed `10 kΩ` `R17` on `TS/MR` so no external thermistor is required) + `TPS7A0230` 3.0 V LDO + `TPS22917` display power switch (`LCD_3V0`) + `4.7 µF` `DECUSB` decoupling (`C30`) + `BAT_ADC` divider to check battery voltage.
-- Display bracket clears all the tall parts underneath, leaves the `J1` latch reachable, and doesn't get in the way of the 38 side pads.
+Parts total ₹3,103.77 on LionCircuits (free shipping) + ₹558.68 GST = ₹3,662.00, plus ₹1,800.00 for the 4-layer HASL PCB from Robu, ₹700.00 for the Sharp screen on DigiKey India and ₹10.00 for filament, coming out to ₹6,172.45 total.
